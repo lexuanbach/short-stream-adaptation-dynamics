@@ -1,0 +1,111 @@
+{
+  "decomposition_max_abs_gap": 2.0122792321330962e-16,
+  "domains": {
+    "forecasting": {
+      "seed_level_reversed_pairs_safety_regret": 0,
+      "seed_level_reversed_pairs_t50": 0,
+      "seed_level_exploratory_reversed_pairs_forgetting": 7,
+      "seed_level_exploratory_reversed_pairs_hysteresis": 2,
+      "seed_level_significant_auc_pairs": 25,
+      "seed_level_kendall_tau": {
+        "t50": 0.5714285714285714,
+        "overshoot": 0.4999999999999999,
+        "hysteresis": 0.0,
+        "forgetting": 0.42857142857142855,
+        "safety_regret": 0.9285714285714285,
+        "calibration_drift": 0.6428571428571428,
+        "cost_seconds": -0.4999999999999999
+      },
+      "exploratory_reversed_pairs_forgetting": 8,
+      "exploratory_reversed_pairs_hysteresis": 2,
+      "clusters": 130,
+      "traces": 1040,
+      "methods": [
+        "eg_ensemble",
+        "frozen",
+        "ogd",
+        "ogd_high_lr",
+        "ogd_l2sp",
+        "ogd_periodic_reset",
+        "ogd_replay",
+        "online_norm"
+      ],
+      "reversed_pairs_safety_regret": 0,
+      "reversed_pairs_t50": 0,
+      "significant_auc_pairs": 27,
+      "kendall_tau": {
+        "t50": 0.5714285714285714,
+        "overshoot": 0.4999999999999999,
+        "hysteresis": 0.0,
+        "forgetting": 0.42857142857142855,
+        "safety_regret": 0.9285714285714285,
+        "calibration_drift": 0.6428571428571428,
+        "cost_seconds": -0.4999999999999999
+      },
+      "t50_censoring_rate": 0.0038461538461538464,
+      "no_impact_rate": 0.4894230769230769
+    },
+    "vision": {
+      "seed_level_reversed_pairs_safety_regret": 0,
+      "seed_level_reversed_pairs_t50": 0,
+      "seed_level_exploratory_reversed_pairs_forgetting": 16,
+      "seed_level_exploratory_reversed_pairs_hysteresis": 0,
+      "seed_level_significant_auc_pairs": 42,
+      "seed_level_kendall_tau": {
+        "t50": 0.45250923281806393,
+        "overshoot": 1.0,
+        "hysteresis": -0.3572441311721557,
+        "forgetting": -0.1979082783981174,
+        "safety_regret": 0.9534883720930234,
+        "calibration_drift": 0.5813953488372093,
+        "cost_seconds": -0.4319297483312999
+      },
+      "exploratory_reversed_pairs_forgetting": 16,
+      "exploratory_reversed_pairs_hysteresis": 14,
+      "clusters": 130,
+      "traces": 1300,
+      "methods": [
+        "anchor_reset",
+        "bn_adapt",
+        "cotta_style",
+        "eata_style",
+        "rdumb_style",
+        "sar",
+        "source",
+        "t3a_style",
+        "tent",
+        "tent_episodic"
+      ],
+      "reversed_pairs_safety_regret": 0,
+      "reversed_pairs_t50": 1,
+      "significant_auc_pairs": 42,
+      "kendall_tau": {
+        "t50": 0.45250923281806393,
+        "overshoot": 1.0,
+        "hysteresis": -0.3572441311721557,
+        "forgetting": -0.1979082783981174,
+        "safety_regret": 0.9534883720930234,
+        "calibration_drift": 0.5813953488372093,
+        "cost_seconds": -0.4319297483312999
+      },
+      "t50_censoring_rate": 0.47846153846153844,
+      "no_impact_rate": 0.2776923076923077
+    }
+  },
+  "forecasting_fixed_reference": {
+    "no_impact_rate": 0.1951923076923077,
+    "seed_level_kendall_tau": {
+      "t50": 0.14285714285714285,
+      "overshoot": -0.21428571428571427,
+      "hysteresis": 0.2857142857142857,
+      "forgetting": 0.42857142857142855,
+      "safety_regret": 0.8571428571428571,
+      "calibration_drift": 0.6428571428571428,
+      "cost_seconds": -0.4999999999999999
+    }
+  },
+  "coverage_source": {
+    "path": "results/ci-validation-20260904/coverage.csv",
+    "sha256": "ea0207cf478681b1db39b50ef26deaa89ce9aebe6cf593d7c858a9273c79eaa5"
+  }
+}

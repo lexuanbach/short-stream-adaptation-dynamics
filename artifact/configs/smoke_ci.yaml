@@ -1,0 +1,18 @@
+name: smoke-ci-validation
+seed: 20260904
+stream_batches: 40
+onset: 10
+pre_window: 5
+safety_delta: 0.10
+smoothing: 3
+p_pre: 0.90
+p_immediate: 0.50
+p_steady: 0.80
+tau: 6.0
+noise_sd: 0.05
+autocorrelations: [0.0, 0.8]
+seeds_per_replicate: 5
+replications: 20
+bootstrap_draws: 50
+block_length: 6
+monte_carlo_curves: 2000

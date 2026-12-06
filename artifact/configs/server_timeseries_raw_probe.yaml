@@ -1,0 +1,43 @@
+name: server-forecasting-etth1-mlp-r4-unclipped-probe
+domain: forecasting
+dataset: ETTh1
+expected_sha256: f18de3ad269cef59bb07b5438d79bb3042d3be49bdeecf01c1cd6d29695ee066
+data_dir: data
+device: auto
+seed: 20260904
+source_fraction: 0.6
+validation_rows: 1000
+lookback: 96
+horizon: 24
+hidden: 256
+train_epochs: 30
+train_batch_size: 64
+learning_rate: 0.001
+probe_windows: 256
+batch_size: 32
+stream_batches: 80
+onset: 20
+release: 50
+period: 15
+ramp_length: 20
+probe_interval: 10
+pre_window: 10
+safety_delta: 0.10
+smoothing: 3
+label_delay_batches: 2
+ogd_learning_rate: 0.001
+ogd_high_learning_rate: 0.01
+replay_buffer: 256
+reset_period: 15
+ogd_l2sp: 0.01
+online_norm_alpha: 0.2
+eg_eta: 1.0
+seeds: [0, 1, 2, 3, 4]
+families: [level, scale, noise]
+severity_levels: [0.5, 1.0]
+shapes: [step, ramp, pulse, recurring]
+compound_family: compound
+policies: [frozen, ogd_replay, ogd_periodic_reset, eg_ensemble]
+bootstrap_draws: 2000
+analysis_seed: 20260905
+independent_scenarios: true

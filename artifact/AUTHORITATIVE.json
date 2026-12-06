@@ -1,0 +1,16 @@
+{
+  "note": "Directories used by the manuscript. Raw result directories pass dynabench verify; derived directories bind inputs by SHA-256.",
+  "directories": [
+    "results/server-vision-r2-20260904",
+    "results/server-forecasting-r2-20260904",
+    "results/analysis-r2",
+    "results/ci-validation-20260904",
+    "results/server-vision-fable-probe-20260904",
+    "results/server-forecasting-nonoverlap-20260904",
+    "results/fable-closure-analysis",
+    "results/server-forecasting-probe-r3-20260905",
+    "results/forecasting-source-probe-analysis-v2",
+    "results/server-forecasting-raw-probe-20260905",
+    "results/unclipped-probe-analysis-v2"
+  ]
+}

@@ -1,0 +1,42 @@
+name: server-vision-cifar10-resnet18-frozen-bn-probe
+domain: vision
+dataset: cifar10
+data_dir: data
+device: auto
+seed: 20260904
+train_epochs: 40
+train_batch_size: 256
+train_augmentation: true
+learning_rate: 0.1
+probe_examples: 512
+batch_size: 32
+stream_batches: 320
+onset: 80
+release: 200
+period: 60
+ramp_length: 80
+probe_interval: 40
+pre_window: 40
+safety_delta: 0.10
+smoothing: 3
+adapt_learning_rate: 0.001
+reset_period: 60
+anchor_threshold: 0.05
+entropy_margin: 0.4
+sar_rho: 0.05
+sar_reset_threshold: 0.2
+eata_l2sp: 1.0
+cotta_learning_rate: 0.001
+cotta_ema: 0.999
+cotta_restore: 0.01
+cotta_confidence_threshold: 0.92
+cotta_augmentations: 4
+t3a_support: 20
+seeds: [5, 6, 7, 8, 9]
+families: [gaussian_noise, contrast, gaussian_blur]
+severity_levels: [1.0]
+shapes: [step, pulse]
+policies: [source, bn_adapt, tent, sar, eata_style, cotta_style, rdumb_style, t3a_style]
+independent_scenarios: true
+bootstrap_draws: 2000
+analysis_seed: 20260904

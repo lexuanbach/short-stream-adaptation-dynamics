@@ -1,0 +1,2096 @@
+{
+  "status": "complete",
+  "result": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905",
+  "streams": 520,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "primary_quantity": "log(final probe MSE / initial probe MSE)",
+  "trace_manifest": [
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed0-compound-s0.5-compound-eg_ensemble.csv",
+      "sha256": "493f40ad6ad428d2cfe72a26010a4e50e4f02b8ceb85348fc72baa8f1110762c"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed0-compound-s0.5-compound-frozen.csv",
+      "sha256": "a8132058cd8d8ab2767af55b10d3cc106d0e55f680ce2c696ef0480334884a31"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed0-compound-s0.5-compound-ogd_periodic_reset.csv",
+      "sha256": "3bf8c359c275e7717e22848d4482cf914146b57c55b911db7809cda3008c076f"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed0-compound-s0.5-compound-ogd_replay.csv",
+      "sha256": "c4cf70f4159d424186c4183e382d17b5b7b438e0c6c48aae0c0014a01f2c2c21"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed0-compound-s1-compound-eg_ensemble.csv",
+      "sha256": "554ea17aa19ae37c4f7194d6a2ad2fe36ff487a55e979d25f6ad2ed368d73fac"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed0-compound-s1-compound-frozen.csv",
+      "sha256": "4e69bdd9e6607539728df6d63eca7578cc67971f21b537c9cc3428fb66542f68"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed0-compound-s1-compound-ogd_periodic_reset.csv",
+      "sha256": "250602fbc1fd16306891985c768cec0fc701b8a8379c868131ef171e058bb13c"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed0-compound-s1-compound-ogd_replay.csv",
+      "sha256": "c2e434e48c048edbd5d262af808a3d4d0e7f952cae0c467117a6975ac9f81ccc"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed0-level-s0.5-pulse-eg_ensemble.csv",
+      "sha256": "55836a37e017997ac6ff46f0530d94f49f9d588199014c32541e6521c4bbfe72"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed0-level-s0.5-pulse-frozen.csv",
+      "sha256": "41c21d60fbfc199b512a2470d7b19f341ba2384c651a4597cdf0476d68181e55"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed0-level-s0.5-pulse-ogd_periodic_reset.csv",
+      "sha256": "887225a503bdb67a35314042d9e22698ef3423b556e20b0e34657a69bcde5ad6"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed0-level-s0.5-pulse-ogd_replay.csv",
+      "sha256": "4bf6f5395cd31bce1674a1eed6ccad966122a97687e95ebafd9d60af4450fc5d"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed0-level-s0.5-ramp-eg_ensemble.csv",
+      "sha256": "6f0e619841d13a0c2d605f7d203a269df8f5d3f509890c08f5b66bdf0b2746bf"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed0-level-s0.5-ramp-frozen.csv",
+      "sha256": "1837dd543a342eee82911ccd857dab5b355816fa0c28e741b9765c6f4d06d32e"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed0-level-s0.5-ramp-ogd_periodic_reset.csv",
+      "sha256": "b1eb7e33d6b07cc6dd72ed72bd4db6794b0b9e46ce9a8ce667fae9705d665303"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed0-level-s0.5-ramp-ogd_replay.csv",
+      "sha256": "a28dd405de5a0ae717cd4acb7180bda9abded55c2c69de5b3c1bfabc05019f67"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed0-level-s0.5-recurring-eg_ensemble.csv",
+      "sha256": "7d901f5a4cbdd6b83bd803961563c8c601696f4fe959e805d2309771b21387c4"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed0-level-s0.5-recurring-frozen.csv",
+      "sha256": "d5bacd405075de183a62a7f0b0aa491f8564be4149c5a8ed7965bc308b12e09d"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed0-level-s0.5-recurring-ogd_periodic_reset.csv",
+      "sha256": "263f3e2947999a20835d2b219b892ef03f3c8ede83d346ba28a466e9d470c5b8"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed0-level-s0.5-recurring-ogd_replay.csv",
+      "sha256": "4b8a7c554626c82da4997b034f94710ece125f09bfc385bec06285488ce7ee23"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed0-level-s0.5-step-eg_ensemble.csv",
+      "sha256": "7a7b944d0df504f64d563a92b179aa3ce55501f488fd209d26d3dedd7b475a6f"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed0-level-s0.5-step-frozen.csv",
+      "sha256": "141c78ed3edd4028a83a6f6873fbd6f20c4abd47e3f071fa7d8c2246a462ee2c"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed0-level-s0.5-step-ogd_periodic_reset.csv",
+      "sha256": "7c17f1b5a24a526eee5d344913ae6a58b4dee919962f8cea452e3f95b561f233"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed0-level-s0.5-step-ogd_replay.csv",
+      "sha256": "25c9d168b6441e51dd844ff56e88a1a2ce3607512c1ed3084e8d1cdbe33e416c"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed0-level-s1-pulse-eg_ensemble.csv",
+      "sha256": "920964a44e70bad37643f4379c896c2838f3343e6ab0deeed7ce5ece1606883f"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed0-level-s1-pulse-frozen.csv",
+      "sha256": "2fa5f7fb8cb4951fb5fb0911220116604960d5213017dde2f77df2148aad52cc"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed0-level-s1-pulse-ogd_periodic_reset.csv",
+      "sha256": "d8e5b838a311d297f86f9ee72540404530916944d15dbbceeb12d51e1cc68f70"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed0-level-s1-pulse-ogd_replay.csv",
+      "sha256": "60b63e381305a4e460511e96b723491fd34ed1d41ecb6f28ee0560a9aa362ef0"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed0-level-s1-ramp-eg_ensemble.csv",
+      "sha256": "1e9d2c1b8e3101b280beb0745dd58709c59272e28e4b209f9b637bfc9f904fb7"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed0-level-s1-ramp-frozen.csv",
+      "sha256": "46bf9ab774593e2b2ffe5d6bf64b8df8034564bd9d16fd815db542aa9ccb525e"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed0-level-s1-ramp-ogd_periodic_reset.csv",
+      "sha256": "eeee4d0b94b69da3987e1181b56439f640a6b487becdf2c852caaee4cc9328ac"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed0-level-s1-ramp-ogd_replay.csv",
+      "sha256": "48bdade2a68ff9cc148e21adcbb07409bc3a6a0697a43b59de6d203dce95b539"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed0-level-s1-recurring-eg_ensemble.csv",
+      "sha256": "b34f12979f1624e52ebae69e5f266b96940d81cf2fb62f8dd3dd86308b0ed645"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed0-level-s1-recurring-frozen.csv",
+      "sha256": "bf9eecde9a69e2130f6cc0c43a69ace4edb47fb6bfdf699f213c8398b31e3113"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed0-level-s1-recurring-ogd_periodic_reset.csv",
+      "sha256": "ddc1905808daddc3caec73c9c3730003b2bfc23781c3c50c9481e77f0bb2eff8"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed0-level-s1-recurring-ogd_replay.csv",
+      "sha256": "c50114f353a38eebc516550205600fabd71553619b7069d40249e521d82f78be"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed0-level-s1-step-eg_ensemble.csv",
+      "sha256": "64b5e6e6d3f8dbf996edc50fb7e178f705dd1371516068525fe8a06c9256b3a3"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed0-level-s1-step-frozen.csv",
+      "sha256": "1f3fbcbaafe81fd37fbb5419a08494429f428ea29a601327e2024df9cb9858ad"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed0-level-s1-step-ogd_periodic_reset.csv",
+      "sha256": "2de9e0873d09967e9ec11f803c2839e048a158c24484f589896462a26a7b3a58"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed0-level-s1-step-ogd_replay.csv",
+      "sha256": "7864bb19b1e42ac55a2b450c6138e615db4346249c08416a92729a9a49d80247"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed0-noise-s0.5-pulse-eg_ensemble.csv",
+      "sha256": "7373a8aeb002b0ec835dfb169f1018cb9b2ac2cfe509d83e36f7ac3d65991942"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed0-noise-s0.5-pulse-frozen.csv",
+      "sha256": "0cc59f6a15e0298b64555c64da73003d68a11fedf592ce14ddc5a94fccc8f58e"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed0-noise-s0.5-pulse-ogd_periodic_reset.csv",
+      "sha256": "b5dc53355146ce28858595eeaeca8bf36d7664a58aa751df63d27d3d51e6f5d1"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed0-noise-s0.5-pulse-ogd_replay.csv",
+      "sha256": "aacbbe2519012aaf11970fc52aaa41beb1651caa082df4a3386e59fc56252257"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed0-noise-s0.5-ramp-eg_ensemble.csv",
+      "sha256": "c6ae894df412a760e2ab0000dd72a296b1620954c69ee4739865cdf3c514f9d9"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed0-noise-s0.5-ramp-frozen.csv",
+      "sha256": "b02699359e91ba1a9e5ee8a60447d664576a4061eefc25ca646e58061248a41e"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed0-noise-s0.5-ramp-ogd_periodic_reset.csv",
+      "sha256": "8698c66969895275a25e919eb64a16aa4ecdb329723a40a43f824f6875e6d5ca"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed0-noise-s0.5-ramp-ogd_replay.csv",
+      "sha256": "ccb48a03e6acb7b4facd5e504b190a2ae7d5df1319e93300bb44988f8493ca3d"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed0-noise-s0.5-recurring-eg_ensemble.csv",
+      "sha256": "b24b079176551efcd32c6e83f50cfc78990bf1c5f0197576ff286e11862b565c"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed0-noise-s0.5-recurring-frozen.csv",
+      "sha256": "1aa384188fa3e39738f6cb7674a11165259671dd7bfa2129b5e24a2ecbd72ab3"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed0-noise-s0.5-recurring-ogd_periodic_reset.csv",
+      "sha256": "bff3a46b3a74ce8f67d43038f6b73aeb089dee83d04a3fc9dc0b2078e49b4726"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed0-noise-s0.5-recurring-ogd_replay.csv",
+      "sha256": "eddecf0fb395be37975258f3db4d7ff5532f2a76b8f9f837c6b3e30b6fb30f22"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed0-noise-s0.5-step-eg_ensemble.csv",
+      "sha256": "24877ed7e5c1e99a4557e13826b2f23056e31e20c76b6017c321b01ba90ef772"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed0-noise-s0.5-step-frozen.csv",
+      "sha256": "5e51272648fb93ed6861fbd6c98e423c73018c046fc6daa95e73756f9e50d20d"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed0-noise-s0.5-step-ogd_periodic_reset.csv",
+      "sha256": "545a70940820c20297c12c72b688c96f34978d63ae37f4ac34383963248a3fe6"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed0-noise-s0.5-step-ogd_replay.csv",
+      "sha256": "f6432200efa87b0e58339d4f1ad1a128ebdf3ecbef194b0aee8e29dc09abfb50"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed0-noise-s1-pulse-eg_ensemble.csv",
+      "sha256": "16b926671ad7158555971efa2986a965868eb28a46a40fbf39ea46ac2ac5aaf2"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed0-noise-s1-pulse-frozen.csv",
+      "sha256": "06ce88f08c57f8548eaea7b1a511f9f7fd1519f21cf22594857048a5a164250e"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed0-noise-s1-pulse-ogd_periodic_reset.csv",
+      "sha256": "50fd110300074944d55cf143f246889897147e2896fc0b5bac317db658afa696"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed0-noise-s1-pulse-ogd_replay.csv",
+      "sha256": "c7dc99658544c0cc96f5b9f1e542917f95059b56934bc3bebc95dfe2f2381fe1"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed0-noise-s1-ramp-eg_ensemble.csv",
+      "sha256": "09815e3f53782302712ec20ee0ff7c765e216c27ed43a26a0c8d4e2443e1ced8"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed0-noise-s1-ramp-frozen.csv",
+      "sha256": "75458f7f857ac873c4d1b01acf47c4db41194fa6a9b6779f37f0e8aa74b46b75"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed0-noise-s1-ramp-ogd_periodic_reset.csv",
+      "sha256": "8c226e01661f0749bdff81e1d060a87d9b91334c68d39ae62124e6f33993e246"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed0-noise-s1-ramp-ogd_replay.csv",
+      "sha256": "0516f1b5363d44d8329256ed4d06ec5bce0345f4ced25b32c918e2bbaa0333a1"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed0-noise-s1-recurring-eg_ensemble.csv",
+      "sha256": "be0c69b88813336e4e9fe9be3a3782f2d0296a9460abf7fd5252e55325f66a6a"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed0-noise-s1-recurring-frozen.csv",
+      "sha256": "ba48374417704a05fb148915f7a914f31b72b0a9c50501052627a56be3cdda4c"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed0-noise-s1-recurring-ogd_periodic_reset.csv",
+      "sha256": "2d5b62e4ed43dccbe69f8f7e75698f8fd94e85852d17a77e71e989e2eedd04ad"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed0-noise-s1-recurring-ogd_replay.csv",
+      "sha256": "7f35006b6d089e0e3d6507f8d7100c839569259becb2e200d4572da16d38a4b6"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed0-noise-s1-step-eg_ensemble.csv",
+      "sha256": "c972c83def01fe8a63f06767034f26c01a8c665f226f1991d3a60a495d5cc6fa"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed0-noise-s1-step-frozen.csv",
+      "sha256": "96cd3776795110871cf612c5d6e4aa6a60e4d73bf709b17c592b30b6f9b0cd59"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed0-noise-s1-step-ogd_periodic_reset.csv",
+      "sha256": "5d0f44a2d6da19fc3e6956fc88b6543f0bb67f35974c41527e54b258bbb002aa"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed0-noise-s1-step-ogd_replay.csv",
+      "sha256": "ffa4203348c99dd3cfa738e1c1260997bc368f698b43e8b0ddaad12bc6ffd10c"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed0-scale-s0.5-pulse-eg_ensemble.csv",
+      "sha256": "bd4df731c069d6e1314a5b20063191d4712fe6107010912b554a5ecf63ea5775"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed0-scale-s0.5-pulse-frozen.csv",
+      "sha256": "a843b5c8d03c15bf8e7fef045211842317ad124ba7e4dd7af6e93c773659c652"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed0-scale-s0.5-pulse-ogd_periodic_reset.csv",
+      "sha256": "ab819a59b3913cdb08f10332e4104f36588940e060cac7aca2b2cbe488eec61d"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed0-scale-s0.5-pulse-ogd_replay.csv",
+      "sha256": "6d02a81b1ceebf0c06b94385f7fffba681488ff7fe0b6fc47bc48e422e80b1cf"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed0-scale-s0.5-ramp-eg_ensemble.csv",
+      "sha256": "4270f9b400362303e7d6da2ab8664804186d3598bb355367352a07128c5bf408"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed0-scale-s0.5-ramp-frozen.csv",
+      "sha256": "aecfadced732592d9fbec60ae503aafb8749f3f3eea1ebed4467576246fa7a25"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed0-scale-s0.5-ramp-ogd_periodic_reset.csv",
+      "sha256": "cdcf3c982ee03206d9eb46698f372ad5480d280ba1ae5dac1ddfa9ac41a355e7"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed0-scale-s0.5-ramp-ogd_replay.csv",
+      "sha256": "1531dacf2487eccc826b8b0f1f2ba4b509b31aeff88b77980a1af73b8c746840"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed0-scale-s0.5-recurring-eg_ensemble.csv",
+      "sha256": "e22852febb9403b1ecae6c331b0816d18cfc3286af88c17ade8218c0c38ed476"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed0-scale-s0.5-recurring-frozen.csv",
+      "sha256": "5bff1461f6848ab6d9622e86d422e859d75fae6875340bd9b36097a786c7663b"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed0-scale-s0.5-recurring-ogd_periodic_reset.csv",
+      "sha256": "2b4631a2f1c68ac20985acb1d6bd20477d8123889d4b3b12cc06cfdc9b6e6eac"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed0-scale-s0.5-recurring-ogd_replay.csv",
+      "sha256": "c96dfdba41c576e945b70593e985402b05dbc04a0903dfdb84e577a92c3cd853"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed0-scale-s0.5-step-eg_ensemble.csv",
+      "sha256": "715f4b39dd3e7b65118c7d9cbf68c273d3ec14a7a95af160a0b095a84b947a4c"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed0-scale-s0.5-step-frozen.csv",
+      "sha256": "9acad466c7c4644bee171ce4e531b72f5a4433124c4bf4695335ac1a94aadf90"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed0-scale-s0.5-step-ogd_periodic_reset.csv",
+      "sha256": "0049fa1add3e3c8933056d76a5df121a66eb2b769522b33f6d3bcf2b4bb6d177"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed0-scale-s0.5-step-ogd_replay.csv",
+      "sha256": "0914177460b5c5691572d3917a4674c35d39f7701c3cfe26d97559d96fae7119"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed0-scale-s1-pulse-eg_ensemble.csv",
+      "sha256": "fd58403ef65ebbc53137700cad857abc533e232d0b95647421774f8d88009042"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed0-scale-s1-pulse-frozen.csv",
+      "sha256": "3432d08f722b3010b279bba193b66606dfbe22adf1002b848a1ce9658685e8cf"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed0-scale-s1-pulse-ogd_periodic_reset.csv",
+      "sha256": "55cc4affe93bdbf0612048ea173522185a628723b783ad44702562ef93b97aef"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed0-scale-s1-pulse-ogd_replay.csv",
+      "sha256": "b530eb8bd67e340fa27d651670126663914d6bf472425ac61c96c50ee682640d"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed0-scale-s1-ramp-eg_ensemble.csv",
+      "sha256": "e0c869b208b6be016170901b40f469762d5e59c2776a1368b4ee631f83a64a3b"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed0-scale-s1-ramp-frozen.csv",
+      "sha256": "521e46399d61f4bc2f80deba3ac385e2b202be834b3ce6a15e8788dcdea9a5c7"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed0-scale-s1-ramp-ogd_periodic_reset.csv",
+      "sha256": "7ab15a1128f47830aef44795c1ab437dc2f202602f8f67941bf830c82b75781e"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed0-scale-s1-ramp-ogd_replay.csv",
+      "sha256": "9e9bebc269441ff322f942645e5852744611cad135abda511685078fb4327356"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed0-scale-s1-recurring-eg_ensemble.csv",
+      "sha256": "547a04b39240a99d1ed38bd517cb6aa73128f0d2e8f9f005f6232cf32d18c11b"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed0-scale-s1-recurring-frozen.csv",
+      "sha256": "dfc7fbfe5504cec8d746e40d582a6870fdd67f60b99a586564e23b002be49971"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed0-scale-s1-recurring-ogd_periodic_reset.csv",
+      "sha256": "b5b482004107e3560c71c9b91011ea692c1ecd3728d6e767c62bf3b9a7583bb4"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed0-scale-s1-recurring-ogd_replay.csv",
+      "sha256": "23ac5207e6d1e1f07b66a2ba5dce244f39316602dfe75605610f9093eee15fc7"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed0-scale-s1-step-eg_ensemble.csv",
+      "sha256": "8726b2ca461a7adb1a59a42cb41f8f4df1d74c19a7fd98126bd03bc4d822fd95"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed0-scale-s1-step-frozen.csv",
+      "sha256": "c7970c2b54ec57bf06b97ae04474e4ea488ad3ef0ea1c218555b81d803943024"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed0-scale-s1-step-ogd_periodic_reset.csv",
+      "sha256": "b6cd67859897cae2d0c1afd0e9c3788e6d292573803e93963faadb83a0a61ada"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed0-scale-s1-step-ogd_replay.csv",
+      "sha256": "5ff0a21071f4721133cd9fe556bca43518c520fb4d544d3c3b0207d58d02ca12"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed1-compound-s0.5-compound-eg_ensemble.csv",
+      "sha256": "da8f8ac3a7c34cf5409c124183785810c571abb15d1c20a52bee7c3621db121c"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed1-compound-s0.5-compound-frozen.csv",
+      "sha256": "ba04e2fa010c8c4cfacec0e0415f2a9d6bdfa5591e58e179eb0b7b06f457d541"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed1-compound-s0.5-compound-ogd_periodic_reset.csv",
+      "sha256": "c4b5f8b45f50be5c9ab7025cd80785ad0b9fd5e05052e5b939b9c3fb937e3b65"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed1-compound-s0.5-compound-ogd_replay.csv",
+      "sha256": "547b86485e7b955250629213d1d1a5ea4393929a628c469205bfba8b884c9445"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed1-compound-s1-compound-eg_ensemble.csv",
+      "sha256": "8b3235c97b4b4bdee50782ca0369fa4285c229fa5261b9513a65ebdd7cc1b64a"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed1-compound-s1-compound-frozen.csv",
+      "sha256": "fc8bbb9f0f9c5b6f938dc68969176e77a5f8aadb02d141963aef2d4f22fcd673"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed1-compound-s1-compound-ogd_periodic_reset.csv",
+      "sha256": "418243fbf2f2378f886f9eb3ae23e5e324061a5f2a1c91f89cfeb68f8d9e218c"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed1-compound-s1-compound-ogd_replay.csv",
+      "sha256": "8d2926646c01e2104ee33591f6500d9e39d67f7ddff7299a58cabda85aa0e2a2"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed1-level-s0.5-pulse-eg_ensemble.csv",
+      "sha256": "9e9edfe89a0ccf6f5298d1d6550d4c46a14aaa3d2ea566995613bffab452aa84"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed1-level-s0.5-pulse-frozen.csv",
+      "sha256": "9d9607b718a0aab8ff1a79f9b472f879df7f6d9ff9d1fdc2ccd5f2106dc40baf"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed1-level-s0.5-pulse-ogd_periodic_reset.csv",
+      "sha256": "db92e90a933a59f1085b367750b90d54077fc09faf39abc57d6e2234a6b26bc3"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed1-level-s0.5-pulse-ogd_replay.csv",
+      "sha256": "88d7046dd47f32663b73ec1e99c0e4d830c359dd9b54dabc5c8d3fafa5405ebf"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed1-level-s0.5-ramp-eg_ensemble.csv",
+      "sha256": "464631b1525957c4d745626d1d5e59248183e1fd0ea30c1e383cbb9d73a13766"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed1-level-s0.5-ramp-frozen.csv",
+      "sha256": "d4b972bd8ca5fab3af6e31db5407b329ff9055b852d0dd136b23038b6db69fc8"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed1-level-s0.5-ramp-ogd_periodic_reset.csv",
+      "sha256": "79e4b02ce0ea595df10fd9f768194787bbbd088c2e98dbccec5fb72e30dadc34"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed1-level-s0.5-ramp-ogd_replay.csv",
+      "sha256": "cb5a00b8fdc8596531b4aa9eac32f94cf01b8401bb617725b2423cf3d10eb881"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed1-level-s0.5-recurring-eg_ensemble.csv",
+      "sha256": "cfe827edd789d485eed929f89f43ee096422913cd29f8bb5e35f6f8fe7efadce"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed1-level-s0.5-recurring-frozen.csv",
+      "sha256": "d4f518a4426d0bb7fe618668f0663a5b26dca09b3c183bbf3ba3c0f3f54f8272"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed1-level-s0.5-recurring-ogd_periodic_reset.csv",
+      "sha256": "884e9e0b704041b141aa47b4a71cb74408c010c3d1aacf720e4c006a970aaca7"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed1-level-s0.5-recurring-ogd_replay.csv",
+      "sha256": "c42dedc51df6fb70035efe68054e8aa3e4c1e46221b098e4c0c5e8da1732130e"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed1-level-s0.5-step-eg_ensemble.csv",
+      "sha256": "afac0616a299a4a816aee5bc80f1ebfe5930ae9869f6d4fd9bf7cb951935afe4"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed1-level-s0.5-step-frozen.csv",
+      "sha256": "92992f43ed356dade58808ab0ad6b5ac4ba39a43b31ae42b5d7ada0354c337ef"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed1-level-s0.5-step-ogd_periodic_reset.csv",
+      "sha256": "3ad2932d1d02db51d1761d3173cdc32be7ca46ec8b8d65af94242969ffb53e14"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed1-level-s0.5-step-ogd_replay.csv",
+      "sha256": "c42c13838318d8ef9485d60a8b360d45194c09edef9feaacd93021d2ab19896a"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed1-level-s1-pulse-eg_ensemble.csv",
+      "sha256": "7d0ac4cb10de0ebad3d84fee9dcfa661cc202780cebb8eeffd59a39496617bf9"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed1-level-s1-pulse-frozen.csv",
+      "sha256": "5591a6570dd37caca8fa89307fe470b7dcb0ea09942ee8837d99486c7954346b"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed1-level-s1-pulse-ogd_periodic_reset.csv",
+      "sha256": "54246f3d6626fa03424a161b4c0f835fee42fae3fc850eba36ce528d40cf4fb0"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed1-level-s1-pulse-ogd_replay.csv",
+      "sha256": "096623a847a0299d85df4ee9339e71490128b228a0ae7f6423b09da38d8cb37d"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed1-level-s1-ramp-eg_ensemble.csv",
+      "sha256": "20bc8fd53a278a225305b38bff5231f361b25e1a1bc3c3855ab2deb4fbcf6a9f"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed1-level-s1-ramp-frozen.csv",
+      "sha256": "354539c706b08d0ae91718e5b7c56ec3227bcee10366a2712b51aca21c641c45"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed1-level-s1-ramp-ogd_periodic_reset.csv",
+      "sha256": "efff18b8166719ebac00dab941559eddb2968b5ad30e44b3923eaed01cc12b84"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed1-level-s1-ramp-ogd_replay.csv",
+      "sha256": "6e7315768274655a2fb427cc07a128f3e029483782a7e36c83d9dbe385f99f99"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed1-level-s1-recurring-eg_ensemble.csv",
+      "sha256": "06fd8dd5b84f2a585d19a401c92b84b65a71c23bad1be62051d3140a0f66f9a9"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed1-level-s1-recurring-frozen.csv",
+      "sha256": "fa7dafa719f739d53f50c19ed55348beb81662f5113d88d782f7c46c6b9f13cc"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed1-level-s1-recurring-ogd_periodic_reset.csv",
+      "sha256": "ae1f0d874ccb01a4e654a2a1aeada221328d3b85d047ef775c9580169ee1587f"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed1-level-s1-recurring-ogd_replay.csv",
+      "sha256": "6f9a932782eed93d0fde6adccc33919b9e80b70cddae5fedee36a43d39ff975d"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed1-level-s1-step-eg_ensemble.csv",
+      "sha256": "2a6c7bf2cc78b38a5b96ce413ec05d4f4e70ff1c0976f60fd8d60cf768f9dc65"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed1-level-s1-step-frozen.csv",
+      "sha256": "a80d29ca929ad35aaf10e8dadd6cd046aa65cbfeeae053c107fbfa286f5239b8"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed1-level-s1-step-ogd_periodic_reset.csv",
+      "sha256": "a617940fe872749386f1eb16d2fc0dde13ae148b3f9b41b672360a3245529733"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed1-level-s1-step-ogd_replay.csv",
+      "sha256": "c02901fc93e72b36165ed1428d2110a3e6ac3ec01f81a3dffd49086eaed21d99"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed1-noise-s0.5-pulse-eg_ensemble.csv",
+      "sha256": "0319dbdc889c9db960f98fab66b1b235e36c360cfdf8350eb4bda82c6cf7d618"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed1-noise-s0.5-pulse-frozen.csv",
+      "sha256": "5a75c2a36898988a1bbec9108d3cfc12b370765d77e8e5f4818e1261708a90c7"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed1-noise-s0.5-pulse-ogd_periodic_reset.csv",
+      "sha256": "dbfb2f5e529f8ee973236b820364180aa7fad29ae8368af01f25c10fabbf2bcf"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed1-noise-s0.5-pulse-ogd_replay.csv",
+      "sha256": "8de036cfbc7234e3c22a7f84ade623a1bb9e4c252cd35b4f43f883ebdd47bf15"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed1-noise-s0.5-ramp-eg_ensemble.csv",
+      "sha256": "b2f2239fe7c59afcc6074dce3edbb9e931ca646a99c1130bb4b5025c3297bb9a"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed1-noise-s0.5-ramp-frozen.csv",
+      "sha256": "6f148f1af286473829006354c885a65d7c374150e381162f40bab5a5b7df722b"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed1-noise-s0.5-ramp-ogd_periodic_reset.csv",
+      "sha256": "1c7af12e48194dffcb3b6697d1ce1f7e4da049dfd04268ca41be41ebcd6aada1"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed1-noise-s0.5-ramp-ogd_replay.csv",
+      "sha256": "2d1809cdf305962b25219b93026218a241da0b8a6f22e763efb95533047f5ba7"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed1-noise-s0.5-recurring-eg_ensemble.csv",
+      "sha256": "5442646d2b404df0330eb641184ca07b13ed79916400cc356bd12efae95510b2"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed1-noise-s0.5-recurring-frozen.csv",
+      "sha256": "445f2f90ef2baee2300241ae22240e8a16e122db7c8146ccabd25905439954fa"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed1-noise-s0.5-recurring-ogd_periodic_reset.csv",
+      "sha256": "9dfe901b24903e7515afaccd74ff2a9a1118064604ca513609b6eab9ab20c944"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed1-noise-s0.5-recurring-ogd_replay.csv",
+      "sha256": "a5a9157b25ddf32736a339781d40d488922be7dd3dc5d0a8704dfc23707715a9"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed1-noise-s0.5-step-eg_ensemble.csv",
+      "sha256": "e6f0c64e48c0a0e02d9ee5e43c5491416623c028d587193d458960832fd807ab"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed1-noise-s0.5-step-frozen.csv",
+      "sha256": "9938c4020903ac0f884a61810875f7a48d28dfa623919f21e594628ba166d315"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed1-noise-s0.5-step-ogd_periodic_reset.csv",
+      "sha256": "fdf1b16e25fe4bed87ab0a11de0b5e4a1e51354dab381cd7bc9d2321589935a5"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed1-noise-s0.5-step-ogd_replay.csv",
+      "sha256": "50c33e46a9d632fc14faac92a3aa31ff90f7fa447bef7a6cc7f42eabde561b98"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed1-noise-s1-pulse-eg_ensemble.csv",
+      "sha256": "d9fd06359dc8c53bcb351423cee25338eefc8801e7c76b67b170353f550d0874"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed1-noise-s1-pulse-frozen.csv",
+      "sha256": "e1f3a1356ee3d866cf7cbf1f3801ed446287024f53c10a49dcadddc8f9c2fd35"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed1-noise-s1-pulse-ogd_periodic_reset.csv",
+      "sha256": "d7e5361963bc5d38e3c67e547c996fabde4106e4c55edf487aa87887e37513e5"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed1-noise-s1-pulse-ogd_replay.csv",
+      "sha256": "eb2bbebf5d443314b81dc53fb987d95adc058b3243022430fee5da7f826b6554"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed1-noise-s1-ramp-eg_ensemble.csv",
+      "sha256": "4d805e3e764aa86b353f61560fd8e55bbf58fc3d045a23ed70cf3a5e6af35b64"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed1-noise-s1-ramp-frozen.csv",
+      "sha256": "ed10079a8c284ffceb362f51450b961fb7d7d9efde70a28da3238ecc4cb3eeea"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed1-noise-s1-ramp-ogd_periodic_reset.csv",
+      "sha256": "c3c1e89cd3ac2ecced3571652474765dd838af8ed08cb857e871ad61c3e5b89d"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed1-noise-s1-ramp-ogd_replay.csv",
+      "sha256": "4986954c30a7cb45be52505812941023892dfdf47cddacf6c44f41fbe64431dc"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed1-noise-s1-recurring-eg_ensemble.csv",
+      "sha256": "a93be03c345dbd6c6ccfa09492868ed50527e55559e7984856f72cc1e18e2896"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed1-noise-s1-recurring-frozen.csv",
+      "sha256": "487f33ff88d04feda7e74185d5b32a5e548c6eb8a0e519639a12f7cbf5067af8"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed1-noise-s1-recurring-ogd_periodic_reset.csv",
+      "sha256": "19842ae75ca01904526b0971833f58aab28e972d4882012495a4b4f84717f007"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed1-noise-s1-recurring-ogd_replay.csv",
+      "sha256": "5fe152592e5090a7a8c70f54bd874b938f0720df6050e9a6bd31b978383d13a0"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed1-noise-s1-step-eg_ensemble.csv",
+      "sha256": "4e149ba0b568a313d53effe28339d7b57acee8a50dae076dfd3f43c2903cad2c"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed1-noise-s1-step-frozen.csv",
+      "sha256": "f623f0977bd10629a0a3ee365e5ffa288108b1d96344a58e8b8657df22cc4db3"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed1-noise-s1-step-ogd_periodic_reset.csv",
+      "sha256": "82d3c40e42de928a5dec8361450b63a90d2fa3675d5c157c6dfb2e0c688f3da8"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed1-noise-s1-step-ogd_replay.csv",
+      "sha256": "078b1f9f1fe089c927becaa1262bfe2949638891d64636395d4b6e663da9db48"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed1-scale-s0.5-pulse-eg_ensemble.csv",
+      "sha256": "dbe2c241be390275235d89b7b5e3a39c86b874a5dbece48be1de59edbdc81f5e"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed1-scale-s0.5-pulse-frozen.csv",
+      "sha256": "ddc4969ecced1c7ce4afee91fe287f2f4d32554f0b7cab7301f9b3b6918bda85"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed1-scale-s0.5-pulse-ogd_periodic_reset.csv",
+      "sha256": "44a8437e39d489521564c6aab0575d290409d8298d32fa10513689ae8a33a787"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed1-scale-s0.5-pulse-ogd_replay.csv",
+      "sha256": "b5c3b36cb23c6ae6720988111f72e8f1749e3647442f17d9006466baebfb2ad6"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed1-scale-s0.5-ramp-eg_ensemble.csv",
+      "sha256": "1eacd911380072bb6d7aac9a7463aad66bb2f2e976e1d6fbe35c858980c6c2c5"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed1-scale-s0.5-ramp-frozen.csv",
+      "sha256": "90a08f49d01a46208305d6c555863efc8bbdc2e8178125faa01030ccd8e21712"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed1-scale-s0.5-ramp-ogd_periodic_reset.csv",
+      "sha256": "c38997d7cd9b8559320bb0cc0c2d441fc98ae09e36e11329edd62691404e801b"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed1-scale-s0.5-ramp-ogd_replay.csv",
+      "sha256": "d7417a8c3114719d0f0c3375dd7a1276f843fe870e409ebbf6cc527e8e360fb2"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed1-scale-s0.5-recurring-eg_ensemble.csv",
+      "sha256": "b4e76bb05f6dede7e3203675ff5bf79af4b7b682c729f73565ecee9408435c5d"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed1-scale-s0.5-recurring-frozen.csv",
+      "sha256": "638dbc09dce0155dfac51a4f147a746f552a060a7652b63e6b4247f89a3591fd"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed1-scale-s0.5-recurring-ogd_periodic_reset.csv",
+      "sha256": "c33d9dc3445d95245cfd4bb5545528fa65a9cfe4ddd0a622f69c4a9f604ea0bd"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed1-scale-s0.5-recurring-ogd_replay.csv",
+      "sha256": "deb5bf4ea706fa83fb3e581044a2e6b1e4282b73c735f49a5f5cbacbb22d01a1"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed1-scale-s0.5-step-eg_ensemble.csv",
+      "sha256": "23fb7f37a446e65ef509c7ddfe1eb104083c839bfac96775fa02cb13c41eb0e8"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed1-scale-s0.5-step-frozen.csv",
+      "sha256": "80f5c65e8e0643a41c3b9afc7c0649429e8d065efc06174d53c577f465b0aa52"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed1-scale-s0.5-step-ogd_periodic_reset.csv",
+      "sha256": "e2d6c66f8751f630c8a4841c2957a3e8f7f0811f68d83b5970addd0d117a2a8c"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed1-scale-s0.5-step-ogd_replay.csv",
+      "sha256": "47045dc36c904d2627c142a33e5d992b86d256a57618ebde69c78161bb0ccfb5"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed1-scale-s1-pulse-eg_ensemble.csv",
+      "sha256": "651b5bad29cc7c2fa9d226e9b941bbbc2cddb6d4f22bffcf6ae26cebbcbf485e"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed1-scale-s1-pulse-frozen.csv",
+      "sha256": "5b226989426e5068bfc185118a368e7e4eea4b492b0aa3192f3f88b48a22ec7b"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed1-scale-s1-pulse-ogd_periodic_reset.csv",
+      "sha256": "aa184ebde397cffada5d1f3787e83fe9eaf1c1e09af3ce8743dbc0aace5bdf80"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed1-scale-s1-pulse-ogd_replay.csv",
+      "sha256": "8f219756c5707e7724930763966c8e90156291c7d77e97388ae72a51c71e6cb9"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed1-scale-s1-ramp-eg_ensemble.csv",
+      "sha256": "56f64b127592c81d612ba472cb1f41d8587b15a7066a1d251533749698441469"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed1-scale-s1-ramp-frozen.csv",
+      "sha256": "66a3789f90433785ca216a0583b1b1c7c51f00aac2fbd1d6c80be75cf0bf6d5c"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed1-scale-s1-ramp-ogd_periodic_reset.csv",
+      "sha256": "b6b55250fd73e81470b3aa72e451c1d6d808c4e5e041e20d59e32f835948f505"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed1-scale-s1-ramp-ogd_replay.csv",
+      "sha256": "28fa615bb98f1b76720a0f7951e32e4b34845f8b5b53e92f2a88edc467c08adf"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed1-scale-s1-recurring-eg_ensemble.csv",
+      "sha256": "28bae50c74d1a799ee16f636194d745ad85181364208cc346bf9e8d555bc393b"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed1-scale-s1-recurring-frozen.csv",
+      "sha256": "3005ed47a04b537828a6847159e2ad1a1a071c7ccf9b30a7802de9e8d24af4a0"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed1-scale-s1-recurring-ogd_periodic_reset.csv",
+      "sha256": "9f24df048872b7d5d6ef9a3ccb9c530ba5475248364093469cc6eecccaf73eb5"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed1-scale-s1-recurring-ogd_replay.csv",
+      "sha256": "86514a325ae7c301093df1d84d15264ce132990b2a5d8deeae7bc212c29bb07a"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed1-scale-s1-step-eg_ensemble.csv",
+      "sha256": "8fe6d314fd2175214fb113b0af272f5e863b5e068766a5ae892e8a2ac92c92e3"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed1-scale-s1-step-frozen.csv",
+      "sha256": "081ff807b14d854d1222332017770857d130bdda8a8b48967fc4e459b0e0e466"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed1-scale-s1-step-ogd_periodic_reset.csv",
+      "sha256": "e57f784639d6d9f18ceba812d6db504695bdce3ae8e5c0fc5f02a4ec31ed10ca"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed1-scale-s1-step-ogd_replay.csv",
+      "sha256": "ce1e317f9e046a1e91319f2e301dc482e7aef2e6b485d370c798579162ff52cc"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed2-compound-s0.5-compound-eg_ensemble.csv",
+      "sha256": "0504a646d9e23edac6459f80444c8041d7d6c244a47f529de4b69bb750d798d9"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed2-compound-s0.5-compound-frozen.csv",
+      "sha256": "8fa0038fbf7a1ea9c7427e78d2eb61813939dad592d091b3646b376c0852a9c0"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed2-compound-s0.5-compound-ogd_periodic_reset.csv",
+      "sha256": "bacc1ecebf91bcfea03a6c97a35965fcb0a6b9cb5493e2f580d98191660bdb33"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed2-compound-s0.5-compound-ogd_replay.csv",
+      "sha256": "cde82239ad0188cd351616acad3cfc7932a3422168d877a1bf3144fc09179ce0"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed2-compound-s1-compound-eg_ensemble.csv",
+      "sha256": "24d9ebb487e5e8ca43a53c76b53e568350a6d5ee6b3d6de81731b2889977e8e2"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed2-compound-s1-compound-frozen.csv",
+      "sha256": "4a70a7686e81fbd93aa3e0f318793d67e51fe23a5e801aa7eb4af08f089ff31c"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed2-compound-s1-compound-ogd_periodic_reset.csv",
+      "sha256": "50dbe13c1f7cb301823b1bcdd3227a4c53ad5aa6dac530f9c8206bab5be834d4"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed2-compound-s1-compound-ogd_replay.csv",
+      "sha256": "e2f05b567ac3e98f2a21f4e299549d0060b720677d1ab0a2ccc0cdf953bf38e0"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed2-level-s0.5-pulse-eg_ensemble.csv",
+      "sha256": "3ba6be89834803facfbd620cbce32436be2a209ace240e35e4dcc1a34a552788"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed2-level-s0.5-pulse-frozen.csv",
+      "sha256": "9d922a00e54a1d98e380a2bc403c6ac28a3778bdc70af656db232c7fc5b77bc1"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed2-level-s0.5-pulse-ogd_periodic_reset.csv",
+      "sha256": "3d1d6bb5ca45d9aaa38ebbfc9d948a24c1638e845a5834f0f5c89c3359d4c2d8"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed2-level-s0.5-pulse-ogd_replay.csv",
+      "sha256": "cace94b705dcb8bc6454e43b79e20d190d03e47e49d4e36b45ff1e0d7fa743b1"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed2-level-s0.5-ramp-eg_ensemble.csv",
+      "sha256": "a67a6073098632c68eda62de915f2bd5dcb44ec9cbb39b57a606c75c3e41bed8"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed2-level-s0.5-ramp-frozen.csv",
+      "sha256": "eb64c86ea536d7918220a83bb38277858cff4c09188b4c28bc30b713cced0d6c"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed2-level-s0.5-ramp-ogd_periodic_reset.csv",
+      "sha256": "b63f3c86cc2cb385bc2dd7ae7691d13326ddca51171484f2723c0f32336be79c"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed2-level-s0.5-ramp-ogd_replay.csv",
+      "sha256": "d6f28b8ca39731b4a570a5b1ef1a4340b2d37b8b8e7aa5c4fe6b165a17930c05"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed2-level-s0.5-recurring-eg_ensemble.csv",
+      "sha256": "b9d770ef3a3cb6ba07a5b746a4360bff105b03157f94f58af2a761053e71c643"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed2-level-s0.5-recurring-frozen.csv",
+      "sha256": "b271fef2b6923e311e0d05055466c66658e88adfada2d77b5205311d95bc3cec"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed2-level-s0.5-recurring-ogd_periodic_reset.csv",
+      "sha256": "0a857388945e5c3cdee5c0d213a2c8745f45e1bf70b94b131233473229d53f39"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed2-level-s0.5-recurring-ogd_replay.csv",
+      "sha256": "827d46a0344fc6a2ee7cadcc1f03a83b0572d0897f4dc4dbf588e8e4d7345cb8"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed2-level-s0.5-step-eg_ensemble.csv",
+      "sha256": "0c8f533bd3227b81e6f3300317628a84c676248b7420bae3ca6ca9bc0937580e"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed2-level-s0.5-step-frozen.csv",
+      "sha256": "66eb7da1e9dda2d6f9285b44c13ca4101edb544d438c52ae77159685b6a093fa"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed2-level-s0.5-step-ogd_periodic_reset.csv",
+      "sha256": "628143cd204e176e5053fb022905f7da2d27c1e158b8a0f0c75c27ba2af6df7a"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed2-level-s0.5-step-ogd_replay.csv",
+      "sha256": "eed0c237c5597de7ff71be10976316c1fd115277bc5c89e1c19dd3086e4f8360"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed2-level-s1-pulse-eg_ensemble.csv",
+      "sha256": "113ab45501939e64910eb0d178f22a1d0e3c0e7f5f51193f46a326734d2671f3"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed2-level-s1-pulse-frozen.csv",
+      "sha256": "873f91fb7734ed3a10980b7e0c3afbda1455e04fed13baafe24102c64bcca918"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed2-level-s1-pulse-ogd_periodic_reset.csv",
+      "sha256": "612ee77ec0038b44a22951442416a6108d35ea3d9cddff557da626d6fc695875"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed2-level-s1-pulse-ogd_replay.csv",
+      "sha256": "c079aa487ac5e22dbbef181de2a9941ece5ba53154f4b456057e376adaf94a42"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed2-level-s1-ramp-eg_ensemble.csv",
+      "sha256": "258bb7e87e6f027f5d1e23e3ddba4a78e26aa5f97748435f5818596e577f8d02"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed2-level-s1-ramp-frozen.csv",
+      "sha256": "ea097e0895dacfdb6bc90a849fab4c3c09b3dc6a533090496133acc7c221558e"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed2-level-s1-ramp-ogd_periodic_reset.csv",
+      "sha256": "14f445667fcf8183fad13dbb0e35c1ac47f31c66f503436bf813b10a337fe3d6"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed2-level-s1-ramp-ogd_replay.csv",
+      "sha256": "93cf37d39eae6549f0bb8beca6ace85b0cbaf5d0f9693d90c2d32b584a25295d"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed2-level-s1-recurring-eg_ensemble.csv",
+      "sha256": "d08d16b479108a925b9492a1452235cbbc79f47915ded4e6b11fed5a0f51507c"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed2-level-s1-recurring-frozen.csv",
+      "sha256": "4e0dfc95fac64c7bc192a42b08f1a1e860e411e2eefbe683497d119636fff3ee"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed2-level-s1-recurring-ogd_periodic_reset.csv",
+      "sha256": "018fd5020a409f053caa6ca70935253655502d685f918a199171a546cc3c5796"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed2-level-s1-recurring-ogd_replay.csv",
+      "sha256": "583dfe94fe2a5b8b6255985ac61c536174cdb7907d92ae6f30ecb29198fab55e"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed2-level-s1-step-eg_ensemble.csv",
+      "sha256": "ff17dde761d5ecadf468d6a935b5239faed3909b81211a3d1191799dc848808b"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed2-level-s1-step-frozen.csv",
+      "sha256": "bdfb9d0a727ed57fc83cbc8ba1abd4191212d3ad64012b1662bec8749c28852a"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed2-level-s1-step-ogd_periodic_reset.csv",
+      "sha256": "b59a5682db684159ab08d9cec9f7c7472f692cd4a7fd8b2d705f624c15df3f62"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed2-level-s1-step-ogd_replay.csv",
+      "sha256": "9a8ad22733a751021402e151d2fd8621db3779393dec19728be2bfd6a6905f27"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed2-noise-s0.5-pulse-eg_ensemble.csv",
+      "sha256": "3529ca34bcea3be1613aa499c4fe5e57bdb297a3802681ce3024e6005ab17965"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed2-noise-s0.5-pulse-frozen.csv",
+      "sha256": "d748e0849d4e449f9d8d213a5427069b03bbb5231d7792f1289558a382466667"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed2-noise-s0.5-pulse-ogd_periodic_reset.csv",
+      "sha256": "76761df6c85d5e01e38b6499706fd61dd8c5d112b9792dbf0cb90ba15c31d79e"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed2-noise-s0.5-pulse-ogd_replay.csv",
+      "sha256": "e8d38e866c6580eaf0b80ff5326440b913cb1326ee3263b6e1da7242c531f65a"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed2-noise-s0.5-ramp-eg_ensemble.csv",
+      "sha256": "ed6002691b8d13d6cabee6c59dc83c7bbda702439d9c1484dde7dd19e082e9c2"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed2-noise-s0.5-ramp-frozen.csv",
+      "sha256": "ad681151f8bf076573b75fc0e0f3923d400f7fc00ee50efa81d6c51f059852ac"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed2-noise-s0.5-ramp-ogd_periodic_reset.csv",
+      "sha256": "25b3ab4aaefa2c1fa741ec7b15a9e2608860d2036a8832b5a715c0ac3f7c5694"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed2-noise-s0.5-ramp-ogd_replay.csv",
+      "sha256": "282b82849a9c5dda1fd71ef05bcc086a6910401106517e02937b433cdbb2b940"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed2-noise-s0.5-recurring-eg_ensemble.csv",
+      "sha256": "7fb0c4919cd45bec8a409d5122e51ef84fe207ff7c5a44f9b68dd2b856d65fb6"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed2-noise-s0.5-recurring-frozen.csv",
+      "sha256": "da42ddb581734f2606a5e6d843627b339e8110b6cac19421fee26dbdd6242d0b"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed2-noise-s0.5-recurring-ogd_periodic_reset.csv",
+      "sha256": "f572f83eabfdd5f746259fb2a7d742d39d2aeb3fd07b75a26d89729a65a04ba7"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed2-noise-s0.5-recurring-ogd_replay.csv",
+      "sha256": "e58918af45d8c55e52c516a8b835ce2bfb1cfe9bfdba5ba0e4c7217e7024259f"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed2-noise-s0.5-step-eg_ensemble.csv",
+      "sha256": "4116f24de6cbf87a821d4668c771c75e0beb0275e6c3cb88f74098ad99592331"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed2-noise-s0.5-step-frozen.csv",
+      "sha256": "b2ca4c788bb1b16278122ca64ea28ebcf8bc276442fb65fc6d98f8ead8daf9f5"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed2-noise-s0.5-step-ogd_periodic_reset.csv",
+      "sha256": "a50d04a3a5fe64991c4c0c116e4451aa9e24536ecd8eed4c0305cb5a9e119e3a"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed2-noise-s0.5-step-ogd_replay.csv",
+      "sha256": "d3c489d3a8ca5b857b72df5153182d63a5aee74515f1e35bc8cfa98560be75bc"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed2-noise-s1-pulse-eg_ensemble.csv",
+      "sha256": "46ee7cd7e21580ad4efef4c95855f836169305c3075a69aa385f7ff02e0d72c9"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed2-noise-s1-pulse-frozen.csv",
+      "sha256": "9cd83231ad454cb4fa63e8b1ecf7e98eac50594ca7a3925fd6f847a37ea6d2fd"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed2-noise-s1-pulse-ogd_periodic_reset.csv",
+      "sha256": "77d1b1f40f972ee7180e26665e8a6c218de9c4047a450552a32e56527b4dab3b"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed2-noise-s1-pulse-ogd_replay.csv",
+      "sha256": "a6b2403614a07c2ac490a7c297536b09af454fc3bc1455ea9c84f51b633bf1bc"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed2-noise-s1-ramp-eg_ensemble.csv",
+      "sha256": "ec501deda6b669b76cda5c24604125a3db87b70a7337124d603e966e5441fa96"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed2-noise-s1-ramp-frozen.csv",
+      "sha256": "0d839f37fdd6772e42c75a2a2ef8590afa6b7c94db3fdfd752218483057aee0e"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed2-noise-s1-ramp-ogd_periodic_reset.csv",
+      "sha256": "a86422c3b03bfc41567d84835baa79794404df3b7ffc4a78aa4b332a0db991d4"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed2-noise-s1-ramp-ogd_replay.csv",
+      "sha256": "ef960c2c27474c270b1f7acc8f4e2e3180040f28fb8e407ab6a7c69cbceb5dce"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed2-noise-s1-recurring-eg_ensemble.csv",
+      "sha256": "b7e0a64bd4f0826321f698c16ef576e53806f56037b99c2d6eda63d15c3d2847"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed2-noise-s1-recurring-frozen.csv",
+      "sha256": "4fc7e1ebaedac9f9368e2db4ba55a04d9a190bab17a3f66c85ed3359dd6c7033"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed2-noise-s1-recurring-ogd_periodic_reset.csv",
+      "sha256": "8f796577356271a59c13239fcab74a5244fe98f4eda062810d6d8a140a23a838"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed2-noise-s1-recurring-ogd_replay.csv",
+      "sha256": "0f11b81e4f99fbced0ff58e4264a7617a9ed3e3180b334a64b0d059ccea27a6e"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed2-noise-s1-step-eg_ensemble.csv",
+      "sha256": "918aa787a239a4e8030f59d98ac3a5d2ff1f90ed620fcc1b9c19e43977708cbc"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed2-noise-s1-step-frozen.csv",
+      "sha256": "ffb73af63f869f74da41250ea320b05274b43ed65d10fcb90c98be14890de65d"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed2-noise-s1-step-ogd_periodic_reset.csv",
+      "sha256": "2ba349a9ff17bd42fb5ed5d2fde7ad6c82669f6799a58d96d948c1f5f82bfd7e"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed2-noise-s1-step-ogd_replay.csv",
+      "sha256": "360f934be3f21f2a21921c87b2a0ce203418b737846b8b957550625b1f9d4eb5"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed2-scale-s0.5-pulse-eg_ensemble.csv",
+      "sha256": "d02d12083bae7342cfaa48d0ff28472fdd10700252bbdae3c24ef6509a2fa51d"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed2-scale-s0.5-pulse-frozen.csv",
+      "sha256": "50ed0e7902f5c118df39c96d57afc594643946fd70376360c53aebf4620ef6ec"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed2-scale-s0.5-pulse-ogd_periodic_reset.csv",
+      "sha256": "0b69de7f930e58f4df10d20ec76d081092f0f8e538b9a963454771a5d5a618f8"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed2-scale-s0.5-pulse-ogd_replay.csv",
+      "sha256": "cd04a2f0835b56deebf697fbb7d72e2d391791782de46026a09651e27b2f7d73"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed2-scale-s0.5-ramp-eg_ensemble.csv",
+      "sha256": "06c3c65a9321bd18c983984fa2f09f488e017971e163f297de011d4fb4e9fbfc"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed2-scale-s0.5-ramp-frozen.csv",
+      "sha256": "c6fad95da735c3be221669f8c82ba659d9a09cb5c5c4e86586c39d1aba489867"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed2-scale-s0.5-ramp-ogd_periodic_reset.csv",
+      "sha256": "c73b263a59d9035e05af9379eeddc177f895b3ac2916428fe24fbaf2a3e09081"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed2-scale-s0.5-ramp-ogd_replay.csv",
+      "sha256": "86b146fb3a856832c3ec8655201169e0b3b2b74184cc0177eb01ec2eefa464cd"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed2-scale-s0.5-recurring-eg_ensemble.csv",
+      "sha256": "1b134b0131b9b8096c9412827238d77e088b6d2a9e535431150be7b64f8fc17c"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed2-scale-s0.5-recurring-frozen.csv",
+      "sha256": "b2109cb62e89e5a80d6bd207077e27b774a1fb4381de41690e1b30dbccb9621c"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed2-scale-s0.5-recurring-ogd_periodic_reset.csv",
+      "sha256": "c7fd4b4af49406553760747eeae5f185b3e32b7c9a934797da3da329d8c72def"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed2-scale-s0.5-recurring-ogd_replay.csv",
+      "sha256": "47ad1b19f031f020b20a4a624b3388cde77d8258a23603c59f85cf039970786a"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed2-scale-s0.5-step-eg_ensemble.csv",
+      "sha256": "2a3c90e1dfdb95e6ccba3f2ed4c88dee4622236441999a75589a98acd92215cf"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed2-scale-s0.5-step-frozen.csv",
+      "sha256": "d6fc606c04c604ae7c8f858e6f301b9e43eec1ae7edb48b4effd05b074453201"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed2-scale-s0.5-step-ogd_periodic_reset.csv",
+      "sha256": "9dc65e9237351e972612c0e2a4e82e3cb4b4e0d6f2912694ae2ec1d00ffd437a"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed2-scale-s0.5-step-ogd_replay.csv",
+      "sha256": "4ed2bee0848b890b47311ef696cc2be7d036aaf31e4cea4ec33911ce7b999e82"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed2-scale-s1-pulse-eg_ensemble.csv",
+      "sha256": "24c77b7851749598e1a4c55b8d726ee7b6ce2c00665be743c419e15b21ab7fe0"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed2-scale-s1-pulse-frozen.csv",
+      "sha256": "a94380b2abd28568c6a74f024266a819c8b54e5c75e67651ca6295c437622128"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed2-scale-s1-pulse-ogd_periodic_reset.csv",
+      "sha256": "66fad02759133da1a8a2f5b0261bf0cc93454e680a274b1138f7c3dcdddab639"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed2-scale-s1-pulse-ogd_replay.csv",
+      "sha256": "5a8a6655bfddff01204eec7fb558e8ced3e0145796137b11044f3c4b74c1d905"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed2-scale-s1-ramp-eg_ensemble.csv",
+      "sha256": "9b628059daa6fd5d6ee7cb64cee02e9c5515f6a198b48e04056fadae568df6ed"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed2-scale-s1-ramp-frozen.csv",
+      "sha256": "5d71b2072d7d2ce1bb41dad26646915e0fa921f1fdbb40ae3761f6fc1d2d17ff"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed2-scale-s1-ramp-ogd_periodic_reset.csv",
+      "sha256": "9d6c82d2cff7b710d87b576b502d96caad8592579f47e814fdb880bcc1545ae2"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed2-scale-s1-ramp-ogd_replay.csv",
+      "sha256": "399271bc9459f3603c85586f1c59c6cba13c7b4cfe86491c2e421f3ff221ae27"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed2-scale-s1-recurring-eg_ensemble.csv",
+      "sha256": "1269ca4e7e1a7c8fe245505cede845a1f35c744cf4ea33a61e52c0d469e934fa"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed2-scale-s1-recurring-frozen.csv",
+      "sha256": "da041ed64f2cde1397868c9eb95d1528d43d18e6deb6484a3b4ffe65aed403e3"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed2-scale-s1-recurring-ogd_periodic_reset.csv",
+      "sha256": "75d3e592352e9052be984836919f030d495f6485167840ae333a8f41f0c31db5"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed2-scale-s1-recurring-ogd_replay.csv",
+      "sha256": "e097889ca4bf197ae2451e1c32b27db99be7345fd9558b53a924d5e04a9aa61c"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed2-scale-s1-step-eg_ensemble.csv",
+      "sha256": "a9c32cf9420341c98b775bd92a89677548312d0e97da8b41e477ccb73fa03754"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed2-scale-s1-step-frozen.csv",
+      "sha256": "42632dd4e7e85758d775b2db7462861b90e2eb3488e5dce03c4732a340f7184c"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed2-scale-s1-step-ogd_periodic_reset.csv",
+      "sha256": "1bc35a72e7d254ca0d2bbff35c93b7aab270b4e3066664835c77e83ab54a199e"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed2-scale-s1-step-ogd_replay.csv",
+      "sha256": "4b97b9b8eaf19b886fd983b9d0e6afc937bf710c3eca353f9c827d38dd8df0ba"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed3-compound-s0.5-compound-eg_ensemble.csv",
+      "sha256": "40081181c6810a6ba2797c5110b7e5a67a3de28bb8fa1e910f1de6a10efd4dea"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed3-compound-s0.5-compound-frozen.csv",
+      "sha256": "389186ca204e2429adc20d4b6fcef860dbcd86774b6736750247d8fe524ee01a"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed3-compound-s0.5-compound-ogd_periodic_reset.csv",
+      "sha256": "9e1e5ecad00f5afeeb209b27d9079befd654cebaa1b0784cabfe3f7a04e9302e"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed3-compound-s0.5-compound-ogd_replay.csv",
+      "sha256": "ae98991bb160a241a1f8366ea82f00d83987e966632f81044e781794fcc71523"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed3-compound-s1-compound-eg_ensemble.csv",
+      "sha256": "3f405fed5a33568c39225cf65cafa881abf058148d3f8453a62d8a5ee344c0c5"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed3-compound-s1-compound-frozen.csv",
+      "sha256": "38450a2c7e6b7f5cda8e8b3535e4abc3addf4f665087862ea76d68870724e41d"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed3-compound-s1-compound-ogd_periodic_reset.csv",
+      "sha256": "4a2fd6f20294a0e2088e3a61ddd2b104e55330fc797687132a0d93b5e87197b4"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed3-compound-s1-compound-ogd_replay.csv",
+      "sha256": "88729ff33f54941793ba23977f7ab2c173138e76ed83ac2950306aa64d3355ad"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed3-level-s0.5-pulse-eg_ensemble.csv",
+      "sha256": "a6728bbf3cda5a6063ed6d757c27313c83230a664662f475e8dd7f59fba273a1"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed3-level-s0.5-pulse-frozen.csv",
+      "sha256": "1e6dc618726a277045719f61e2707578e8752eb5d5b3405dc67e685acd854b13"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed3-level-s0.5-pulse-ogd_periodic_reset.csv",
+      "sha256": "0aa8339ed450f79a888712122a4ec8ad9fa4ca3d5a7735f0fa07e4711dafc36b"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed3-level-s0.5-pulse-ogd_replay.csv",
+      "sha256": "d5f4c1df7537974183a93d51e91178a2b239b8f74c2876adac16f82c334f318e"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed3-level-s0.5-ramp-eg_ensemble.csv",
+      "sha256": "5617cc0fbcce9c5d49cbfb41269d9e87ffd1dc771bcf170ad3cb08cf84b49038"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed3-level-s0.5-ramp-frozen.csv",
+      "sha256": "d667533f761a5c13c269e68ecac86b9e130b96b5eb99ff5bd4420f572b246f63"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed3-level-s0.5-ramp-ogd_periodic_reset.csv",
+      "sha256": "fed5bdd60986b6278617b1e50a5a61546be55da586b5f953f06d595ee78b510e"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed3-level-s0.5-ramp-ogd_replay.csv",
+      "sha256": "9798556cfe0556bba9135ff33645e71c90f7f898fe830cb8bf3b3ed1e0c55c8a"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed3-level-s0.5-recurring-eg_ensemble.csv",
+      "sha256": "89a042bd34cfbb821cbac9d8f53cc89369a8157d789c9db83cb95a2716cb7a9e"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed3-level-s0.5-recurring-frozen.csv",
+      "sha256": "8a943d12db3ad016c2093aae2bb9a85e3d1060edda721f9df7b2a2b5f861fe70"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed3-level-s0.5-recurring-ogd_periodic_reset.csv",
+      "sha256": "918b13a0f3387299c67a9b22f4c25b5f29d17b8ffd1177ae11f871120af7f1c8"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed3-level-s0.5-recurring-ogd_replay.csv",
+      "sha256": "27c7184b1fa3591fb7325e707334c611d809c51340ca231bc89766eb6a61bed7"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed3-level-s0.5-step-eg_ensemble.csv",
+      "sha256": "a8621eced242bd0a77c240e475a6cc9e7cf135093f2e69900ecb7b36a2fffe86"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed3-level-s0.5-step-frozen.csv",
+      "sha256": "3774fa7f60bb632ac6dfb8f633f61c58a618a2a80e2ffcb1444a2e734329274c"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed3-level-s0.5-step-ogd_periodic_reset.csv",
+      "sha256": "8328372be1b2bf4693734646accd57585fc747aadf75d8ce38c3831e1638d413"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed3-level-s0.5-step-ogd_replay.csv",
+      "sha256": "36a8d5c97b4f01be757164c3f0cf61f40cdcb1e26ef0ab45deeee69db4d5745d"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed3-level-s1-pulse-eg_ensemble.csv",
+      "sha256": "4c7ead148810e90400974e437c26a7b64ae4699ed4d6f62950855430b135c6cc"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed3-level-s1-pulse-frozen.csv",
+      "sha256": "8e471181a711bec011d8ffdd6f051e6662fbd08d39188f35e2913dd7cda12095"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed3-level-s1-pulse-ogd_periodic_reset.csv",
+      "sha256": "9739b4fc83ca4a9b24fae82e72cff4629eae41bde1b6bf6980d2051508c715fa"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed3-level-s1-pulse-ogd_replay.csv",
+      "sha256": "ca033f4fce9bdae5d4b07839386d39107a2175fa8216f4f8bc2145f959377527"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed3-level-s1-ramp-eg_ensemble.csv",
+      "sha256": "515ac62125c925f8fe5bb0b5d10e18e94975ae0701d428b93b5df64140a90c0e"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed3-level-s1-ramp-frozen.csv",
+      "sha256": "edee68a34ed27fb20f2a9c662078d098e1bc71e7eb33643559a35b67954acfcd"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed3-level-s1-ramp-ogd_periodic_reset.csv",
+      "sha256": "379b8e82453acdbdfb118566bc9bd564e2d9fcc4e962b94b733ad38ff3937f74"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed3-level-s1-ramp-ogd_replay.csv",
+      "sha256": "2a13038ca6db81a8615edb3e8c8bb4b883eb7b0ddb245e36547b09c7bc625691"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed3-level-s1-recurring-eg_ensemble.csv",
+      "sha256": "b03580b65c05aa644441e9fe036da251cc696b2252bc15fb9b253e1626388cfc"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed3-level-s1-recurring-frozen.csv",
+      "sha256": "4f2078c869c7039b3076a0b04f8779147852746e92d4ee18ec1dde5073536250"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed3-level-s1-recurring-ogd_periodic_reset.csv",
+      "sha256": "b1e677cd5d0f8992b68dea3feca1fe1992f8c9852b7c5b95e9e484e227a8412d"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed3-level-s1-recurring-ogd_replay.csv",
+      "sha256": "e3dbb671e5ab16b442def768eabc27e97535ab7875a97ade15af9f132a171544"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed3-level-s1-step-eg_ensemble.csv",
+      "sha256": "266aeec17284d8a26a9fd35bc0464885bdddf57b4e14e23b3f9c76c6f391a3c8"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed3-level-s1-step-frozen.csv",
+      "sha256": "8e4a8e06c49eea338c9a2b8fdd086cb31711d464cf8566c709653e85bf901597"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed3-level-s1-step-ogd_periodic_reset.csv",
+      "sha256": "b9196e24a8bbb005b8b6efcbb5a3b756f3396e3ee10680615e10c45260ad8f5b"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed3-level-s1-step-ogd_replay.csv",
+      "sha256": "0ff76f45e9da97c36063404212fc84201f0ccb27556eb2b480e4a0dcc9bc998b"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed3-noise-s0.5-pulse-eg_ensemble.csv",
+      "sha256": "300b1bdd1ca65b057948b33d0a8147141661f5d0f375fb0624b26f01324b1f79"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed3-noise-s0.5-pulse-frozen.csv",
+      "sha256": "7d14ff790e12fde8b8c2e3a60a28b4eeee0e566d2727eb8110ca34e18aa602ac"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed3-noise-s0.5-pulse-ogd_periodic_reset.csv",
+      "sha256": "25a3316d4cf654737fb15dfc3e52bcb33582e733a692d98510da1794407bb261"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed3-noise-s0.5-pulse-ogd_replay.csv",
+      "sha256": "53110f99aa223f288d01361a2f511b4f87edfd3a94c2ab40fbf43adf06d5f4de"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed3-noise-s0.5-ramp-eg_ensemble.csv",
+      "sha256": "5a459d84617018f5911e3ef600146d146e2e8db1405101e66a173ff15466c0f7"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed3-noise-s0.5-ramp-frozen.csv",
+      "sha256": "61a3f9309590e22e7308cedbf6388cca4de79749140176349083ca525d7b8ad0"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed3-noise-s0.5-ramp-ogd_periodic_reset.csv",
+      "sha256": "3e308686057b84c3ac85a5d9c28a4d3eea8858aa3db25db9bb7a61e61aae5a4a"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed3-noise-s0.5-ramp-ogd_replay.csv",
+      "sha256": "f79ae17084bac918dfb41450268c272ee08300696d1ea1a8c6953fe63217edfa"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed3-noise-s0.5-recurring-eg_ensemble.csv",
+      "sha256": "d88782fc06b6541efaea043b0cd702aeb6af29356525adbba1ce71775e6e694b"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed3-noise-s0.5-recurring-frozen.csv",
+      "sha256": "b02f6a4c90e1dfec13bfcf404ee68f1b7589897333e3be8073f3a1f4080c882c"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed3-noise-s0.5-recurring-ogd_periodic_reset.csv",
+      "sha256": "57dcbfd2f7e6cbdec8a6cd3719c095b6ed73f298bd6904f4abef1a6ac6919726"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed3-noise-s0.5-recurring-ogd_replay.csv",
+      "sha256": "bd000607ccff50f02ec37685e1d0592cfe30f49fc635f7f4b40cc56066253228"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed3-noise-s0.5-step-eg_ensemble.csv",
+      "sha256": "a95b049bd97ff491ff581e1db6e951fd105326b849b525cfee6dfb62ec74e029"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed3-noise-s0.5-step-frozen.csv",
+      "sha256": "7951dbd02118f819eb8afd65f17342cb5f55e749e8168c79498e3b4440d94ded"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed3-noise-s0.5-step-ogd_periodic_reset.csv",
+      "sha256": "fd1029d661085f59084568a277cc63eb42d45fbde24429ab0c513a987b139189"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed3-noise-s0.5-step-ogd_replay.csv",
+      "sha256": "758c1e30af47ed5234e197c6225612bcd7b223b5338b81228412eec52e061425"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed3-noise-s1-pulse-eg_ensemble.csv",
+      "sha256": "79d1f63ec3c5c9361ff500e245a6b3fe7965201a750aa1b580b710375b3cfd57"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed3-noise-s1-pulse-frozen.csv",
+      "sha256": "fdacfa902e5f91b40df285f3429fb48514170018ecf06e6dfb17a9a026c3f2d2"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed3-noise-s1-pulse-ogd_periodic_reset.csv",
+      "sha256": "36e46d2ca9121f7e5091d73800188c2fe3486488588f28f4b059ddb051c398b3"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed3-noise-s1-pulse-ogd_replay.csv",
+      "sha256": "5b0fc182161e4d85ac32f833631d89ccf1454927a734b88464a52a6b2a002f8a"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed3-noise-s1-ramp-eg_ensemble.csv",
+      "sha256": "93adc0625c9f9fa500989e863ebaaf2345dabd029f3063ffeb6a681d6ef53173"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed3-noise-s1-ramp-frozen.csv",
+      "sha256": "72b3e905e8a80a77d6d6572fb3fdaeb9069b0508d117ea42c5911e9930b59ab5"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed3-noise-s1-ramp-ogd_periodic_reset.csv",
+      "sha256": "e7404c57ec81ef2eb4ad1c42e32ba5d573dfa4bb4207d284a43e9625c8ccfd14"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed3-noise-s1-ramp-ogd_replay.csv",
+      "sha256": "5ff950393899844c833eff0a6b877244a0196819da883e02780247799cfecfdf"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed3-noise-s1-recurring-eg_ensemble.csv",
+      "sha256": "61b51079d4eda374e9e13dcef6a070d7323039959b0d721b5c9c79dabab04b21"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed3-noise-s1-recurring-frozen.csv",
+      "sha256": "59db32777149e03addc25b2fb606acda20ec7bf6777ebc47e7ae0f92f1f235d4"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed3-noise-s1-recurring-ogd_periodic_reset.csv",
+      "sha256": "1443dcd7d55915b2f8258d4feba8b02364dc32c31b62cc2288bbfa258852979b"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed3-noise-s1-recurring-ogd_replay.csv",
+      "sha256": "b0ac34f38d08120de835d8421e368bdbb066dbba1841fbc205b5f315fc9bf851"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed3-noise-s1-step-eg_ensemble.csv",
+      "sha256": "4addedc01d7973876f4455d728a773c6b0ee1abad9b4214a37ce784d3c811c1b"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed3-noise-s1-step-frozen.csv",
+      "sha256": "d22d742948886f93ce70e5ec1342196c1c5b1b7711fd8ab798f73b3f44a7bc25"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed3-noise-s1-step-ogd_periodic_reset.csv",
+      "sha256": "fdfecdb9751ded0d32648edc26a149a143b046a96e58dd10e9d47b0578c5a05a"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed3-noise-s1-step-ogd_replay.csv",
+      "sha256": "69f64cd03476072a9cc6a441436f4190ae480ad3aa443d550785670780080075"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed3-scale-s0.5-pulse-eg_ensemble.csv",
+      "sha256": "7fffc03239b1e222780b7b770869f4eabb395cc0c5a905c5a40d8ea3400c9e78"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed3-scale-s0.5-pulse-frozen.csv",
+      "sha256": "0d56dd61027af6afa69df2929178536a25b47752e58d6a238933270c55123bca"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed3-scale-s0.5-pulse-ogd_periodic_reset.csv",
+      "sha256": "1186bbe1d1e3aed6cf6a365d0fa50c86a2103487d91c29d8b657e486652250d6"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed3-scale-s0.5-pulse-ogd_replay.csv",
+      "sha256": "7e733653eca3163a0587fef3cf6912d898d0bed7cd8e197123dd58eaaf95b261"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed3-scale-s0.5-ramp-eg_ensemble.csv",
+      "sha256": "be3660207942c5f3e87e0d6e8472155ccfa2aa3e94a32e0f7007d379e83b7b43"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed3-scale-s0.5-ramp-frozen.csv",
+      "sha256": "bc37ecef3415ecbe2c635ca9705a5838fadbbeed70faaee9da5a8d4ee2ea3d1c"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed3-scale-s0.5-ramp-ogd_periodic_reset.csv",
+      "sha256": "0b53e7f38addcaeab161066020316cb42595168a07b567a8029c9707c44a9fdb"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed3-scale-s0.5-ramp-ogd_replay.csv",
+      "sha256": "038f552f1269400e3651ee60fc016aeea7fd569a3e61f3784e46d50b7c7c3c8a"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed3-scale-s0.5-recurring-eg_ensemble.csv",
+      "sha256": "71ee2709f8b72711f9fedde2934ba94fced0cd69dd21278897d2b041fc27cce6"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed3-scale-s0.5-recurring-frozen.csv",
+      "sha256": "b231e686490fab88857da4802e2ebe7d058761e0000e447c0a25375cce05e5cc"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed3-scale-s0.5-recurring-ogd_periodic_reset.csv",
+      "sha256": "bd161486f81459d46162c2b179b1af3b27169b1991e4e0457eb35c9a50e48d59"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed3-scale-s0.5-recurring-ogd_replay.csv",
+      "sha256": "99e556de4553420ecfc2430ff48b78101f17c2d110ca25f808b0c06f530244a8"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed3-scale-s0.5-step-eg_ensemble.csv",
+      "sha256": "f5fa731300e768989d83bfa037eb4254debfdd355e85ff473fd25f546615954d"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed3-scale-s0.5-step-frozen.csv",
+      "sha256": "12cf84cf64abd8065c489d50a18feee1695d09269618425e2da9e898eb2a2d87"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed3-scale-s0.5-step-ogd_periodic_reset.csv",
+      "sha256": "7c6248faa480bebb146a71156590400ca5cd2211024cc9000da03644be832a6a"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed3-scale-s0.5-step-ogd_replay.csv",
+      "sha256": "fbbf94c89bb40dbe1c8feb5fbc9400387da11324f6986055912c064e14f1f324"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed3-scale-s1-pulse-eg_ensemble.csv",
+      "sha256": "2e18672f116bed93f8d1f7be12cba2d8dd6c0491dba68c25aa05b7ba3f6b42c3"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed3-scale-s1-pulse-frozen.csv",
+      "sha256": "8bf41c89c0106e230d3ca41d607995a6c93caa84f7d363b7cb8175dc16ccb966"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed3-scale-s1-pulse-ogd_periodic_reset.csv",
+      "sha256": "de1b1a79eda2177a4a457aa6ec6ff0fa4d2e046d2a9fd983a86ea5d0212ba7b2"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed3-scale-s1-pulse-ogd_replay.csv",
+      "sha256": "93bc48d9d4cfd215f80c719c2760d56bb36a148970685357510caa2529309a3e"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed3-scale-s1-ramp-eg_ensemble.csv",
+      "sha256": "a0326b53d48777aeb7ee8a4e5182295c0f2f000b418d20faf008bcb271f58a92"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed3-scale-s1-ramp-frozen.csv",
+      "sha256": "6e898e99394ef4872d11bd6e916225e091f6db8d4eeb2ebc76904562747c1ae3"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed3-scale-s1-ramp-ogd_periodic_reset.csv",
+      "sha256": "29c57f1ba519edbe358124d3fee9b6fdfa19e956bf2ac821473557129ba93ea4"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed3-scale-s1-ramp-ogd_replay.csv",
+      "sha256": "54fa45b38e089da4c94b57219915e2bb572248f006e27caae9dc43012559c1fc"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed3-scale-s1-recurring-eg_ensemble.csv",
+      "sha256": "de51653db41a44c6a788e6c616e00d59d21c18708904caf076b1c5594c302269"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed3-scale-s1-recurring-frozen.csv",
+      "sha256": "3623f49df93a1fa75778e7a1831cd1075beb7012e50c5a0be7194154b1b1eca7"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed3-scale-s1-recurring-ogd_periodic_reset.csv",
+      "sha256": "ddb5136654aaf1cad805c03b0bb88b7649f8da7a28ae2d99503734425722ed4c"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed3-scale-s1-recurring-ogd_replay.csv",
+      "sha256": "f95a8d7853c77e09f61bda8c4cfc779b5b83541fd359423a4974cf1b6a980cb8"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed3-scale-s1-step-eg_ensemble.csv",
+      "sha256": "27f11f5744818e582d5aabfdffff0c644925b2031a9c8af9b46540b8367fd1c2"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed3-scale-s1-step-frozen.csv",
+      "sha256": "6c12b0c68087815a663313f1c24d9a9f9c8be3a29f4a09e97a755c76804f0204"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed3-scale-s1-step-ogd_periodic_reset.csv",
+      "sha256": "0d81129f7a034e94169f87a313c469386aeac0239d04920aed571e631953089b"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed3-scale-s1-step-ogd_replay.csv",
+      "sha256": "7e0eabb9fa8ba135aa142164b0be8fac357059c5ce163fa02f988770cbe121be"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed4-compound-s0.5-compound-eg_ensemble.csv",
+      "sha256": "aa76b96ed22e74ea402a69f997381c159ad21ddc66cbf92c887698a93b096b23"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed4-compound-s0.5-compound-frozen.csv",
+      "sha256": "4a406db88392c833c06e36ab983754566f99d3e4e338d5a0eb909169036eabc9"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed4-compound-s0.5-compound-ogd_periodic_reset.csv",
+      "sha256": "2570b914386dc9e9ae0a2d100bdb152314ca7b9e509961826184d9fb97d4eafc"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed4-compound-s0.5-compound-ogd_replay.csv",
+      "sha256": "63b32055ef08ec76bdc46d4f9af22a3d5975ee2481bdad5a6e56a40c1e909368"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed4-compound-s1-compound-eg_ensemble.csv",
+      "sha256": "77d7a0f58697a43288845956faded6c99c5004e294ddf6551a93a9508fada452"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed4-compound-s1-compound-frozen.csv",
+      "sha256": "5c78e3a0bf434dea8e2c5a7ba5efb5ebd5d3ea4c439a6861c73a74b8de24f7ac"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed4-compound-s1-compound-ogd_periodic_reset.csv",
+      "sha256": "35debd640a02913508726910ce31a1c8bcbc265f68a4b0b900f0483068a9f1b0"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed4-compound-s1-compound-ogd_replay.csv",
+      "sha256": "5aa7cc487488ec7848ad232c5cbcf369f6b7adb7d209cd209d613646ab8a3cd2"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed4-level-s0.5-pulse-eg_ensemble.csv",
+      "sha256": "4df26c5a9903ecf36320035c007e29a03c195de22a79288190c8c602c2952382"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed4-level-s0.5-pulse-frozen.csv",
+      "sha256": "6b927928ff3118ec9dc0f5d27cca534eb2336dc112df8bcfc0a8269d99d5a68b"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed4-level-s0.5-pulse-ogd_periodic_reset.csv",
+      "sha256": "9da25dcd2cd135bbf1bc5de1ff8e88f573050e77eaa904b74c10b03ee6fe5cdb"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed4-level-s0.5-pulse-ogd_replay.csv",
+      "sha256": "fb78569b3761cfa20d806febdad84f364cf1e4d6e6372f1d28b49759dccf46d0"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed4-level-s0.5-ramp-eg_ensemble.csv",
+      "sha256": "9533b9aa892479a800b936e298b948bc6f202e4ed266cb68cd0526035948fb98"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed4-level-s0.5-ramp-frozen.csv",
+      "sha256": "9621338dfc598b259a9efe8f24e0fd2ed25596a6b21b47d3c46f6705209d6f2d"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed4-level-s0.5-ramp-ogd_periodic_reset.csv",
+      "sha256": "e2fd65cdc05976e775e6c68718265ecf51596f93e45499cb2b198894f457bb99"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed4-level-s0.5-ramp-ogd_replay.csv",
+      "sha256": "db795439d7c7079ec7e906783cc91f18214fa1e4ab4ce4b74432865634bd70c7"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed4-level-s0.5-recurring-eg_ensemble.csv",
+      "sha256": "cac9382865c55345f5b26bea44f4ab1a4f0de24f6b93918b5b12b75e3daa78a7"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed4-level-s0.5-recurring-frozen.csv",
+      "sha256": "f24f2926740bdc4ff3eded718e0d770c1f42b8f7db45964466e1392323aaa6f8"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed4-level-s0.5-recurring-ogd_periodic_reset.csv",
+      "sha256": "5110058b243c6d540a971cf2e9cb5cadf1d36e368195f3354e0f5849b59a419e"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed4-level-s0.5-recurring-ogd_replay.csv",
+      "sha256": "f2708f49bf50dff5ff8f8ca275c616ca66a59a4a056639e5bc4c854a11c3dd73"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed4-level-s0.5-step-eg_ensemble.csv",
+      "sha256": "095203262ece62db18ca352b48560cef685444b70d0664da2e544a0236762710"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed4-level-s0.5-step-frozen.csv",
+      "sha256": "6619b2d271436c4a68911946d8c59caf28f3162a288a0c85dbbedc1161be0cc5"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed4-level-s0.5-step-ogd_periodic_reset.csv",
+      "sha256": "337f5e260a34ea28a1cf32f2f2d90acc4b3eb0e40b99fe12201ee27b8678e9ef"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed4-level-s0.5-step-ogd_replay.csv",
+      "sha256": "3d1e1cc7a1fb68d8aea18e9c61417e9ea189b6ac5b86e01bd395b93352a82c41"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed4-level-s1-pulse-eg_ensemble.csv",
+      "sha256": "60ddb9c866b4b9ef8faecc59c2dbdca399ff2654df3672d2cc89da0ddf11e0a7"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed4-level-s1-pulse-frozen.csv",
+      "sha256": "f87c7cef64be46b0867ab5f687616825ae85b56839f37c4d5279f436d1611c83"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed4-level-s1-pulse-ogd_periodic_reset.csv",
+      "sha256": "45048660d891826b45d08e75dc8d79e3a855ea4acda036c668ea5cb992070482"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed4-level-s1-pulse-ogd_replay.csv",
+      "sha256": "2051c003af0fb881e785946c93e27813b3e98438403117d747af01bb17d4c041"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed4-level-s1-ramp-eg_ensemble.csv",
+      "sha256": "d115815475cf26af620da744da7cf8ff932bdbc4e489dd9edcad1adf7426f8ca"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed4-level-s1-ramp-frozen.csv",
+      "sha256": "ed6bc1379326bf66e2111c28193f6e0b6ac4f5488cd5530aa9947cd161bf5ed9"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed4-level-s1-ramp-ogd_periodic_reset.csv",
+      "sha256": "e6a948c1bcd951d6d36175a56481ffeb4f041165e0b8cd838a6656f160955481"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed4-level-s1-ramp-ogd_replay.csv",
+      "sha256": "2ec501f919045042f92e18d229801e0232d21a542d4431bf447e5b2e1a2d2c2e"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed4-level-s1-recurring-eg_ensemble.csv",
+      "sha256": "59ea34919448c81bb55f28e4b0b143d0f102a58e50bcbf6e3a2ab3e72371bff4"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed4-level-s1-recurring-frozen.csv",
+      "sha256": "3b8bb4779d9c06ff9d79de302588953978fc83eef0937c961dc0cfb299bb357e"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed4-level-s1-recurring-ogd_periodic_reset.csv",
+      "sha256": "5f50fad54c744c49e738bc2d21b430e62b634be7ac74af69b056d472fb27ccfe"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed4-level-s1-recurring-ogd_replay.csv",
+      "sha256": "7b5a7f133057ebde5deb881b78b01acb4031058a93e208e7db5f8c01f62bc561"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed4-level-s1-step-eg_ensemble.csv",
+      "sha256": "bc7154c20ea16c38bda7f44cfdf46aeb0fe05682c2813a81e64afa6fe9c755f0"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed4-level-s1-step-frozen.csv",
+      "sha256": "090291848e80bf08d3e0e01cbf1dc0e724bc94a3f622d08dcff385b2aec2b58b"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed4-level-s1-step-ogd_periodic_reset.csv",
+      "sha256": "95c25704500f477213c51bdc9a3a20224c6c0fed17f499e7349fa1e260cc4c83"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed4-level-s1-step-ogd_replay.csv",
+      "sha256": "18b3ba628226f91ef463d0fbb30295f6d808aa08356ecdd75eb6e66aba8a6a53"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed4-noise-s0.5-pulse-eg_ensemble.csv",
+      "sha256": "ab48691a9a7e4f008165e0c72e9715bd4afac34921e15845df05137b94c755c8"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed4-noise-s0.5-pulse-frozen.csv",
+      "sha256": "fe194b7f81780fd897f70c6c7011dcfcf584991dfa5e3aa179127f4a7950b98b"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed4-noise-s0.5-pulse-ogd_periodic_reset.csv",
+      "sha256": "f5a2e26c3235f8a5b4e1d265b1b7ed4608a3dfbfb2181ed209b9fd753449f52a"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed4-noise-s0.5-pulse-ogd_replay.csv",
+      "sha256": "43bb79c7214db93a851a6470414c7da918ff9da5253cddb85d4afea6b855efe0"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed4-noise-s0.5-ramp-eg_ensemble.csv",
+      "sha256": "e0e2f73cb360ae5771e9ac55b3cf012a73caa71af91af024cb3c4bc8d10a364b"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed4-noise-s0.5-ramp-frozen.csv",
+      "sha256": "5f9f1d69b9d07784bdf2f5cbbe7cbc028d3db1904a768865eb63a22de830898a"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed4-noise-s0.5-ramp-ogd_periodic_reset.csv",
+      "sha256": "bf63e3a5367082c87a05fbbdb12f5b314ae14c58fcc91fff2e19939b249c4218"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed4-noise-s0.5-ramp-ogd_replay.csv",
+      "sha256": "39d587d2f77348fc2457d88b223add085baf256ab33f28963bfbec9166c6ba74"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed4-noise-s0.5-recurring-eg_ensemble.csv",
+      "sha256": "522d1d98ce66981b288131d84198119eae3d375bffe79684f5bc3018ab0e3b1b"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed4-noise-s0.5-recurring-frozen.csv",
+      "sha256": "a81ea504ead8e358ad19f782b9f7e4bcf49e8e3c24925b0f36c5dbed5d378c7a"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed4-noise-s0.5-recurring-ogd_periodic_reset.csv",
+      "sha256": "489c831715d1875c61a5b577d6e616688f407204a603f4391c0b2f876486d303"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed4-noise-s0.5-recurring-ogd_replay.csv",
+      "sha256": "0385c7f5b5414d2debe57c6d57d472c957bad54318fd638ee87bff2e60c2ee2d"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed4-noise-s0.5-step-eg_ensemble.csv",
+      "sha256": "70fef8c9231887813c3b686edade625aa844083695978a45cd05ff6f57cd163e"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed4-noise-s0.5-step-frozen.csv",
+      "sha256": "4eea83c5a94f3d1ae8a4340b4713f1fa21175dac23e1ae260377178f6ae752f6"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed4-noise-s0.5-step-ogd_periodic_reset.csv",
+      "sha256": "9c3105278bd0a5bcdfe3c2ecd6974b435a62b264db598a8bfcb426bb6931187b"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed4-noise-s0.5-step-ogd_replay.csv",
+      "sha256": "7a61a082afd01321a0fcef0f77fd250107c14d93050d22872b37255b49192788"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed4-noise-s1-pulse-eg_ensemble.csv",
+      "sha256": "c53703fa4dc9a4021f3b1eaeab9d20f8842d00b020233c7e5f1bb38e347f566e"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed4-noise-s1-pulse-frozen.csv",
+      "sha256": "0d210037d4835343741cc050677dfb4aa000ab5b82d27b7bfe1b62ab0c4cedf1"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed4-noise-s1-pulse-ogd_periodic_reset.csv",
+      "sha256": "adba61aa17d53659a47f3711b03bfec9e4dd9c71676654d93c75409da718654d"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed4-noise-s1-pulse-ogd_replay.csv",
+      "sha256": "6393757b696b5e8bec1a27c8a4a7bb1c26ed5d8119ab32c4bcc03fe4337db24a"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed4-noise-s1-ramp-eg_ensemble.csv",
+      "sha256": "edf755c4462945d2a5befb08bc8bfac39cb995fbc9cb762eb701ccd88bfb186d"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed4-noise-s1-ramp-frozen.csv",
+      "sha256": "a4a57873ad7f562f37a92c5b5171e56a194037b53556aa1000aca4ac6d84445a"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed4-noise-s1-ramp-ogd_periodic_reset.csv",
+      "sha256": "f46477b40e5f9f13f7a34046ab1caaf7cb6b435b752d09c39ca19acc2d9e791a"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed4-noise-s1-ramp-ogd_replay.csv",
+      "sha256": "73b63196a8b68adfe9e5ea928f04efb952982cd115d6f3699dd56e60d9f25777"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed4-noise-s1-recurring-eg_ensemble.csv",
+      "sha256": "7cacfa26d2ee9a542b67b1e463f1ed67dfd115e0ba4dbbf74ce120f1e669701e"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed4-noise-s1-recurring-frozen.csv",
+      "sha256": "7b97d41a0a3b9ab6576e881f444e8b6a5556d98fbde3680e8f6e771bd879d1f3"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed4-noise-s1-recurring-ogd_periodic_reset.csv",
+      "sha256": "43b7a252ae54026301046a9c6726c103dbef834f80b3aa3f80f6b3f4b56d623a"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed4-noise-s1-recurring-ogd_replay.csv",
+      "sha256": "5302bf03cbf9c9740c0b92c62fac9bf18e61f40e13300b83a38936eda316f45c"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed4-noise-s1-step-eg_ensemble.csv",
+      "sha256": "939621b76b26f1224a3ca41247f28a5258ab38bc422a7fe8ff118f9e7714f41e"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed4-noise-s1-step-frozen.csv",
+      "sha256": "9c693b6b803e68c5dae23485ff18220db0e86f1ad89b4703d7ba7b1bf166a1cb"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed4-noise-s1-step-ogd_periodic_reset.csv",
+      "sha256": "2296af82439378c65e36422cd8ebf8eafc7290a42ae1928f6a1b05e87062d09f"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed4-noise-s1-step-ogd_replay.csv",
+      "sha256": "92818fba79e302a027e8529a840f1401e5ababbcea01c82c8fa06fb414ef8d8e"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed4-scale-s0.5-pulse-eg_ensemble.csv",
+      "sha256": "8d7154542bd929d686609be3592a898b5848282bda030d554cf7c6a3624dcb72"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed4-scale-s0.5-pulse-frozen.csv",
+      "sha256": "3f73259b2344b298b383921727ac6cc050845853cb768fd82e997b0041b92f6c"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed4-scale-s0.5-pulse-ogd_periodic_reset.csv",
+      "sha256": "c370b47868bb6435a70be7151c9abc0f08754a97fddcdaccec67261886c5c7a4"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed4-scale-s0.5-pulse-ogd_replay.csv",
+      "sha256": "e674f5803f456cc6cc9a943ace85f5ccad10e32cb29c018783c885ac49e140b2"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed4-scale-s0.5-ramp-eg_ensemble.csv",
+      "sha256": "2bd890d4b92513517fe26c8732683f6c51280c64c63602b9ab5376ec960496c6"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed4-scale-s0.5-ramp-frozen.csv",
+      "sha256": "e66a0b263761b757830a91e04b212922b445242fc0cf9050363f039ee1598ac1"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed4-scale-s0.5-ramp-ogd_periodic_reset.csv",
+      "sha256": "e45092660ddf1abe44fc30fb233620c2501c42bac9c1ca57187b9c71f95c2bcd"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed4-scale-s0.5-ramp-ogd_replay.csv",
+      "sha256": "fbe42fbfc37f931fd0a40aac3488c203387a7e6ec640831dc84461eb7600c3b3"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed4-scale-s0.5-recurring-eg_ensemble.csv",
+      "sha256": "b267470d7a5055795992df170802d680c4f7b5e095a71a2d7f2b944a477568b2"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed4-scale-s0.5-recurring-frozen.csv",
+      "sha256": "e6e8661612f3a7b32080e21fb5fd49d5aee87c7ee54fec8dda69bcba93232beb"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed4-scale-s0.5-recurring-ogd_periodic_reset.csv",
+      "sha256": "e5e97fec96d2636a58a52f43343205801023e2d2e58b9e4eced1301a506aa340"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed4-scale-s0.5-recurring-ogd_replay.csv",
+      "sha256": "b92c7f4e9fc5f89ece4ab6cad3cc2cba2e34080b6b19f411b660bd2ba3454c42"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed4-scale-s0.5-step-eg_ensemble.csv",
+      "sha256": "8e511f08c056fe047e0441509c196aaf7f08a2a4b05bebc5ad52c0c654db8e97"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed4-scale-s0.5-step-frozen.csv",
+      "sha256": "f5d5091f5dc5f5b38add7b4ed7b0a7d4b5a8d426132b5cf94e0ac7668c6e6978"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed4-scale-s0.5-step-ogd_periodic_reset.csv",
+      "sha256": "7e19f39ac95bd93d1b58a9ab1806b1fed8703b5a5c3ed2c874b55a5e68239f1c"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed4-scale-s0.5-step-ogd_replay.csv",
+      "sha256": "da58412ed414b191eb6fd91508a83df1e69acf932b2958f813325b95970d3734"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed4-scale-s1-pulse-eg_ensemble.csv",
+      "sha256": "80777691bf2aa624927b65f787f8a4d766ae4389f995de970dd15314d7245f7d"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed4-scale-s1-pulse-frozen.csv",
+      "sha256": "92bf293e4024667c1fc1db1f7c084b194eabf34c1cb88336ba7c823a49c6a74a"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed4-scale-s1-pulse-ogd_periodic_reset.csv",
+      "sha256": "8b853b62000b08f7afcf9d2e1b35ee0ad8fd1573530b2af83acdab9eb7414c3d"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed4-scale-s1-pulse-ogd_replay.csv",
+      "sha256": "4951ab2fd3b23f2734516e23edd6d45b43ea4117ff7e63f7089f14b80f2bb1d1"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed4-scale-s1-ramp-eg_ensemble.csv",
+      "sha256": "e7926e63dc21044945601de31c85e8d6d93053a95dfe8b81cdeba38bcc0005ce"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed4-scale-s1-ramp-frozen.csv",
+      "sha256": "ae00dd9c660a9406448e00f9e462f543aaa6a1cbccc7c82988da4814345491cd"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed4-scale-s1-ramp-ogd_periodic_reset.csv",
+      "sha256": "efc39573c3de2e504fd8ac0c5ff5d43a279f992c4cde6095ffc72e9c66ac6563"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed4-scale-s1-ramp-ogd_replay.csv",
+      "sha256": "a0fc72b8fa12f274613c37c1b47043b6bd2937cb546f8e2b09eefdaed922b361"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed4-scale-s1-recurring-eg_ensemble.csv",
+      "sha256": "d603e7553e06dd14f78dc409dbe3a0afc5f0e5f1c175ac463d2f0dce6931ac59"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed4-scale-s1-recurring-frozen.csv",
+      "sha256": "bd8f5ba7d64f393659044bcfc474685d02c4489301bab2a2afb0dd16b2a75d07"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed4-scale-s1-recurring-ogd_periodic_reset.csv",
+      "sha256": "4f39c29590c5aff3153844a12c71465dfd96315566449d88b58e7257c35a1149"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed4-scale-s1-recurring-ogd_replay.csv",
+      "sha256": "b769a77c2d31a194ce7daa10364e756a4de98257917f375644583dc6cc2e406f"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed4-scale-s1-step-eg_ensemble.csv",
+      "sha256": "289c4dc9a91cadcec0838b0ab6aa2c816c6b6ee5ebe4c961b46bfd4444f99a4f"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed4-scale-s1-step-frozen.csv",
+      "sha256": "c4d5ca9c2fa7f1bd011909ab98545e1e436d8813028a60fb04449adeaf220fb0"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed4-scale-s1-step-ogd_periodic_reset.csv",
+      "sha256": "57b890f9e2381aece258b6c2e96f56afcd397bbefb9434c3bc02f3fbd87a3c1f"
+    },
+    {
+      "trace": "/Users/xuanbachle/Desktop/05_Notes/2026/0-Working/NDICA/Neurocomputing-P4-DynaBench-360/artifact/results/server-forecasting-raw-probe-20260905/traces/seed4-scale-s1-step-ogd_replay.csv",
+      "sha256": "1458d17b457172eaefe5ece0e1f32ed7a87268e84f766ed37f86f3a7435226ea"
+    }
+  ],
+  "executed_analysis_sha256": "36a31b2f524bf7d1f03f0fe0e18da43e70ece5abb37f5739cd9d4495662bcd70"
+}

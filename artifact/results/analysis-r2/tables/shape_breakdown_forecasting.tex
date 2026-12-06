@@ -1,0 +1,15 @@
+\begin{tabular}{lrrrrrrrrrrrr}
+\toprule
+Policy & \multicolumn{2}{c}{step} & \multicolumn{2}{c}{ramp} & \multicolumn{2}{c}{pulse} & \multicolumn{2}{c}{recurring} & \multicolumn{2}{c}{compound} & \multicolumn{2}{c}{$H$} \\
+ & $T_{50}$ & $R^{\mathrm{safe}}$ & $T_{50}$ & $R^{\mathrm{safe}}$ & $T_{50}$ & $R^{\mathrm{safe}}$ & $T_{50}$ & $R^{\mathrm{safe}}$ & $T_{50}$ & $R^{\mathrm{safe}}$ & pulse & recurring \\
+\midrule
+eg\_ensemble & 5.1 & 11.14 & 1.7 & 12.05 & 5.7 & 12.31 & 2.6 & 11.40 & 2.8 & 15.91 & 0.071 & 0.015 \\
+frozen & 5.1 & 15.79 & 1.8 & 15.70 & 2.9 & 13.66 & 2.1 & 13.58 & 2.0 & 21.10 & 0.009 & 0.006 \\
+ogd & 3.5 & 9.58 & 1.5 & 12.58 & 5.6 & 13.35 & 2.0 & 14.17 & 2.8 & 14.57 & 0.116 & 0.047 \\
+ogd\_high\_lr & 5.4 & 18.84 & 2.6 & 19.68 & 3.0 & 20.46 & 3.8 & 18.54 & 6.0 & 18.92 & 0.212 & -0.038 \\
+ogd\_l2sp & 3.4 & 9.62 & 1.5 & 12.56 & 5.6 & 13.21 & 2.0 & 14.10 & 2.8 & 14.79 & 0.112 & 0.048 \\
+ogd\_periodic\_reset & 4.0 & 10.89 & 1.1 & 13.20 & 5.6 & 11.87 & 1.3 & 11.05 & 1.6 & 18.30 & 0.094 & 0.014 \\
+ogd\_replay & 4.0 & 7.66 & 1.1 & 9.11 & 5.7 & 10.35 & 2.3 & 9.90 & 3.2 & 10.26 & 0.016 & -0.052 \\
+online\_norm & 4.0 & 14.77 & 1.9 & 15.71 & 4.2 & 17.96 & 2.8 & 15.37 & 5.0 & 17.51 & 0.024 & -0.210 \\
+\bottomrule
+\end{tabular}

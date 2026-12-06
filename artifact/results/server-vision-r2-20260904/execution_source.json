@@ -1,0 +1,18 @@
+{
+  "code_sha256": {
+    "__init__.py": "a5d526c648ab4839b53b12ce57ff2b1447308b4c805b09702899f12cf5043ba2",
+    "analysis.py": "33d60d3065fad25dd7c01d001798cadb91771086581e68d1b563f29073f255d8",
+    "civalidation.py": "91659d261d0897fe919a04b5372cef8e9da2508b5b408915c6d5e39b90ac8640",
+    "cli.py": "7f5ff11d6d04caad06fac825ff9bd0f4557611d682ceb06d5486cdaee42df5b7",
+    "common.py": "4a31da2e20995f5943650e440277e07a76b3c3895966f24490e16f79e103b13a",
+    "timeseries.py": "a4b0cd67dc5038e44048cb32c8f3bd1eeeec0f2c2d31d83ecae75d1ba95c44d1",
+    "vision.py": "5e4da89ec41c219c9bb052cf556db2a02ff16f268cf25510c0f20b9f6aac2d1b"
+  },
+  "config_file_sha256": "182476de9647fa77ff0d6a651aac4d5c0b5b35a3abc1d0ea7f6890c6ab272150",
+  "canonical_config_hash": "3a29382389bc34c0df12b6a6430fd299aadeab0601dd7faac30b1a9dfa013a33",
+  "data_manifest": {
+    "train.parquet": "8428b53a88a11ac374111006708df51469e315a22ac6d66470afd9c78d2ae883",
+    "test.parquet": "841389e6f2d64f28bf17310e430aebac20ec3ba611a3c5e231dc93c645ce84de"
+  },
+  "source_model_sha256": "3be56a2694021fa34e44679d7521c0d1509b4429e5ffd0cd6e129bd1c9a2553b"
+}

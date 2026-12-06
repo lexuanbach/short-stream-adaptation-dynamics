@@ -1,0 +1,31 @@
+{
+  "status": "pass",
+  "principal_etth1_overlap": {
+    "clusters": 130,
+    "unique_offsets": 129,
+    "offset_min": 98,
+    "offset_max": 4254,
+    "segment_window_starts": 2560,
+    "pairs": 8385,
+    "fraction_with_overlap": 0.8616577221228384,
+    "mean_overlap_fraction": 0.4934914001937984,
+    "median_overlap_fraction": 0.53046875,
+    "q90_overlap_fraction": 0.913671875,
+    "maximum_overlap_fraction": 1.0
+  },
+  "nonoverlap": {
+    "directional_replication_passed": true,
+    "segments": 2
+  },
+  "distinct_vision_methods": [
+    "bn_adapt",
+    "cotta_style",
+    "eata_style",
+    "rdumb_style",
+    "sar",
+    "source",
+    "t3a_style",
+    "tent"
+  ],
+  "inputs_sha256": "125693e6e5ee4dd87ea5889b287de9ca572cff09f4caac1ed1f6c51a0e38f27e"
+}

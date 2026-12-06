@@ -1,0 +1,13 @@
+{
+  "code_sha256": {
+    "__init__.py": "a5d526c648ab4839b53b12ce57ff2b1447308b4c805b09702899f12cf5043ba2",
+    "analysis.py": "fc4c274564ed1fac694c5772e0d682fb8209ef49a08bcebe06d7088c9d6fcff2",
+    "civalidation.py": "91659d261d0897fe919a04b5372cef8e9da2508b5b408915c6d5e39b90ac8640",
+    "cli.py": "7f5ff11d6d04caad06fac825ff9bd0f4557611d682ceb06d5486cdaee42df5b7",
+    "common.py": "4a31da2e20995f5943650e440277e07a76b3c3895966f24490e16f79e103b13a",
+    "timeseries.py": "a4b0cd67dc5038e44048cb32c8f3bd1eeeec0f2c2d31d83ecae75d1ba95c44d1",
+    "vision.py": "5e4da89ec41c219c9bb052cf556db2a02ff16f268cf25510c0f20b9f6aac2d1b"
+  },
+  "config_file_sha256": "d37a9c47f8ef40aabb7513a127aee63adc7cf323d5bdc9da3a71d7186a361332",
+  "canonical_config_hash": "c08eb765f757128226daf6c0fb5acc197dd592866819950e804fc6ad30665ccb"
+}

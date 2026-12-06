@@ -1,0 +1,12 @@
+{
+  "replications": 1000,
+  "seeds_per_replicate": 5,
+  "bootstrap_draws": 500,
+  "block_length": 8,
+  "min_coverage_by_procedure": {
+    "block_residual": 0.765,
+    "cluster_seed": 0.156,
+    "naive_residual": 0.435,
+    "t_seed": 0.161
+  }
+}

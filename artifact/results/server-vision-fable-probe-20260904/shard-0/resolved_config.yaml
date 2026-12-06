@@ -1,0 +1,61 @@
+adapt_learning_rate: 0.001
+analysis_seed: 20260904
+anchor_threshold: 0.05
+batch_size: 32
+bootstrap_draws: 2000
+cotta_augmentations: 4
+cotta_confidence_threshold: 0.92
+cotta_ema: 0.999
+cotta_learning_rate: 0.001
+cotta_restore: 0.01
+data_dir: data
+dataset: cifar10
+device: auto
+domain: vision
+eata_l2sp: 1.0
+entropy_margin: 0.4
+families:
+- gaussian_noise
+- contrast
+- gaussian_blur
+independent_scenarios: true
+learning_rate: 0.1
+name: server-vision-cifar10-resnet18-frozen-bn-probe
+onset: 80
+period: 60
+policies:
+- source
+- bn_adapt
+- tent
+- sar
+- eata_style
+- cotta_style
+- rdumb_style
+- t3a_style
+pre_window: 40
+probe_examples: 512
+probe_interval: 40
+ramp_length: 80
+release: 200
+reset_period: 60
+safety_delta: 0.1
+sar_reset_threshold: 0.2
+sar_rho: 0.05
+seed: 20260904
+seeds:
+- 5
+- 6
+- 7
+- 8
+- 9
+severity_levels:
+- 1.0
+shapes:
+- step
+- pulse
+smoothing: 3
+stream_batches: 320
+t3a_support: 20
+train_augmentation: true
+train_batch_size: 256
+train_epochs: 40

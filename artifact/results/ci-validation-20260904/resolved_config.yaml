@@ -1,0 +1,21 @@
+autocorrelations:
+- 0.0
+- 0.5
+- 0.8
+block_length: 8
+bootstrap_draws: 500
+monte_carlo_curves: 20000
+name: ci-validation-ar1
+noise_sd: 0.05
+onset: 20
+p_immediate: 0.5
+p_pre: 0.9
+p_steady: 0.8
+pre_window: 10
+replications: 1000
+safety_delta: 0.1
+seed: 20260904
+seeds_per_replicate: 5
+smoothing: 3
+stream_batches: 80
+tau: 6.0

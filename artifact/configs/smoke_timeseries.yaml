@@ -1,0 +1,42 @@
+name: smoke-forecasting-synthetic
+domain: forecasting
+dataset: synthetic
+synthetic_rows: 4000
+synthetic_channels: 3
+data_dir: data
+device: cpu
+seed: 20260904
+source_fraction: 0.6
+validation_rows: 400
+lookback: 48
+horizon: 12
+hidden: 64
+train_epochs: 5
+train_batch_size: 64
+learning_rate: 0.001
+probe_windows: 128
+batch_size: 16
+stream_batches: 40
+onset: 10
+release: 25
+period: 8
+ramp_length: 10
+probe_interval: 10
+pre_window: 5
+safety_delta: 0.10
+smoothing: 3
+ogd_learning_rate: 0.001
+ogd_high_learning_rate: 0.01
+replay_buffer: 128
+reset_period: 8
+ogd_l2sp: 0.01
+online_norm_alpha: 0.2
+eg_eta: 1.0
+seeds: [0, 1]
+families: [level, noise]
+severity_levels: [1.0]
+shapes: [step, pulse]
+compound_family: compound
+policies: [frozen, online_norm, ogd, ogd_high_lr, ogd_replay, ogd_periodic_reset, ogd_l2sp, eg_ensemble]
+bootstrap_draws: 200
+analysis_seed: 20260904

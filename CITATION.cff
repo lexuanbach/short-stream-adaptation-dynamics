@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Please cite this versioned research artifact and the accompanying manuscript."
+title: "Evaluating Adaptation Dynamics in Neural Systems: When Are Short-Stream Averages Sufficient?"
+type: software
+authors:
+  - family-names: Le
+    given-names: Xuan-Bach
+  - family-names: Le
+    given-names: Thi-Hong-Cuc
+version: submission-2026-12-06
+date-released: 2026-12-06
+repository-code: "https://github.com/lexuanbach/short-stream-adaptation-dynamics"
+license: MIT

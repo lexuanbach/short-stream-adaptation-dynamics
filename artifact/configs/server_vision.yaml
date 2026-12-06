@@ -1,0 +1,42 @@
+name: server-vision-cifar10-resnet18
+domain: vision
+dataset: cifar10
+data_dir: data
+device: auto
+seed: 20260904
+train_epochs: 40
+train_batch_size: 256
+train_augmentation: true
+learning_rate: 0.1
+probe_examples: 512
+batch_size: 128
+stream_batches: 80
+onset: 20
+release: 50
+period: 15
+ramp_length: 20
+probe_interval: 10
+pre_window: 10
+safety_delta: 0.10
+smoothing: 3
+adapt_learning_rate: 0.001
+reset_period: 15
+anchor_threshold: 0.05
+entropy_margin: 0.4
+sar_rho: 0.05
+sar_reset_threshold: 0.2
+eata_l2sp: 1.0
+cotta_learning_rate: 0.001
+cotta_ema: 0.999
+cotta_restore: 0.01
+cotta_confidence_threshold: 0.92
+cotta_augmentations: 4
+t3a_support: 20
+seeds: [0, 1, 2, 3, 4]
+families: [gaussian_noise, contrast, gaussian_blur]
+severity_levels: [0.6, 1.0]
+shapes: [step, ramp, pulse, recurring]
+compound_family: compound
+policies: [source, bn_adapt, tent, tent_episodic, sar, eata_style, cotta_style, rdumb_style, anchor_reset, t3a_style]
+bootstrap_draws: 2000
+analysis_seed: 20260904

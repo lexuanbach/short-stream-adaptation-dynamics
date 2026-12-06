@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this artifact, please cite the accompanying paper."
+title: "When stream averages suffice: a protocol for evaluating adaptive neural dynamics"
+abstract: "Perturbation API, response functionals, registered traces, and analyses for measuring the transient response of test-time adaptation and online forecasting policies."
+version: "0.2.0"
+date-released: "2026-09-05"
+license: MIT
+authors:
+  - name: "Anonymous authors"
+keywords:
+  - test-time adaptation
+  - online forecasting
+  - benchmark methodology
+  - transient response
